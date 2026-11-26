@@ -1,0 +1,305 @@
+texto,categoria,origem
+Acender circuito,Iluminação pública,dados_recife_156
+Iluminacao publica: Acender circuito,Iluminação pública,dados_recife_156
+Solicitação de acender circuito no bairro Vasco Da Gama,Iluminação pública,dados_recife_156
+Solicitação de acender circuito no bairro Dois Unidos,Iluminação pública,dados_recife_156
+Solicitação de acender circuito no bairro Madalena,Iluminação pública,dados_recife_156
+Solicitação de acender circuito no bairro Torroes,Iluminação pública,dados_recife_156
+Solicitação de acender circuito no bairro Jiquia,Iluminação pública,dados_recife_156
+Solicitação de acender circuito no bairro Passarinho,Iluminação pública,dados_recife_156
+Capinacao em via nao pavimentada,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza urbana: Capinacao em via nao pavimentada,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via nao pavimentada no bairro Sao Jose,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via nao pavimentada no bairro Passarinho,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via nao pavimentada no bairro Bongi,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via nao pavimentada no bairro Cohab Ibura De Cima,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via nao pavimentada no bairro Campina Do Barreto,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via nao pavimentada no bairro Nova Descoberta,Coleta de lixo e limpeza urbana,dados_recife_156
+Capinacao em via pavimentada,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza urbana: Capinacao em via pavimentada,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via pavimentada no bairro Imbiribeira,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via pavimentada no bairro Campo Grande,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via pavimentada no bairro Brasilia Teimosa,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via pavimentada no bairro Dois Unidos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via pavimentada no bairro Casa Amarela,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via pavimentada no bairro Jordao,Coleta de lixo e limpeza urbana,dados_recife_156
+"Denuncia de arboviroses (dengue, chikungunya, zika virus)",Outros problemas urbanos,dados_recife_156
+"Denuncias: Denuncia de arboviroses (dengue, chikungunya, zika virus)",Outros problemas urbanos,dados_recife_156
+"Solicitação de denuncia de arboviroses (dengue, chikungunya, zika virus) no bairro Santo Amaro",Outros problemas urbanos,dados_recife_156
+"Solicitação de denuncia de arboviroses (dengue, chikungunya, zika virus) no bairro Alto Jose Bonifacio",Outros problemas urbanos,dados_recife_156
+"Solicitação de denuncia de arboviroses (dengue, chikungunya, zika virus) no bairro Cacote",Outros problemas urbanos,dados_recife_156
+"Solicitação de denuncia de arboviroses (dengue, chikungunya, zika virus) no bairro Bongi",Outros problemas urbanos,dados_recife_156
+"Solicitação de denuncia de arboviroses (dengue, chikungunya, zika virus) no bairro Ilha Do Retiro",Outros problemas urbanos,dados_recife_156
+"Solicitação de denuncia de arboviroses (dengue, chikungunya, zika virus) no bairro Boa Viagem",Outros problemas urbanos,dados_recife_156
+Erradicacao de arvores,Árvores e áreas públicas,dados_recife_156
+Arborizacao: Erradicacao de arvores,Árvores e áreas públicas,dados_recife_156
+Solicitação de erradicacao de arvores no bairro Madalena,Árvores e áreas públicas,dados_recife_156
+Solicitação de erradicacao de arvores no bairro Porto Da Madeira,Árvores e áreas públicas,dados_recife_156
+Solicitação de erradicacao de arvores no bairro Boa Viagem,Árvores e áreas públicas,dados_recife_156
+Solicitação de erradicacao de arvores no bairro Parnamirim,Árvores e áreas públicas,dados_recife_156
+Solicitação de erradicacao de arvores no bairro Cordeiro,Árvores e áreas públicas,dados_recife_156
+Solicitação de erradicacao de arvores no bairro Prado,Árvores e áreas públicas,dados_recife_156
+Erradicacao ponto critico lixo - acao socioambiental,Coleta de lixo e limpeza urbana,dados_recife_156
+Acao educativa: Erradicacao ponto critico lixo - acao socioambiental,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de erradicacao ponto critico lixo - acao socioambiental no bairro Dois Irmaos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de erradicacao ponto critico lixo - acao socioambiental no bairro Iputinga,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de erradicacao ponto critico lixo - acao socioambiental no bairro Apipucos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de erradicacao ponto critico lixo - acao socioambiental no bairro Dois Unidos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de erradicacao ponto critico lixo - acao socioambiental no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de erradicacao ponto critico lixo - acao socioambiental no bairro Fundao,Coleta de lixo e limpeza urbana,dados_recife_156
+Fiscalizacao de descarte irregular de poda,Coleta de lixo e limpeza urbana,dados_recife_156
+Fiscalizacao urbana: Fiscalizacao de descarte irregular de poda,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Sao Jose,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Cohab Ibura De Cima,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Boa Viagem,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Areias,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Pina,Coleta de lixo e limpeza urbana,dados_recife_156
+Implantacao de poste,Iluminação pública,dados_recife_156
+Poste: Implantacao de poste,Iluminação pública,dados_recife_156
+Solicitação de implantacao de poste no bairro Nova Descoberta,Iluminação pública,dados_recife_156
+Solicitação de implantacao de poste no bairro Cacote,Iluminação pública,dados_recife_156
+Solicitação de implantacao de poste no bairro Cordeiro,Iluminação pública,dados_recife_156
+Solicitação de implantacao de poste no bairro Cohab Ibura De Cima,Iluminação pública,dados_recife_156
+Solicitação de implantacao de poste no bairro Jardim Sao Paulo,Iluminação pública,dados_recife_156
+Solicitação de implantacao de poste no bairro Boa Viagem,Iluminação pública,dados_recife_156
+Instalacao de papeleiras,Coleta de lixo e limpeza urbana,dados_recife_156
+Fiscalizacao urbana: Instalacao de papeleiras,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de instalacao de papeleiras no bairro Guabiraba,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de instalacao de papeleiras no bairro Ilha Joana Bezerra,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de instalacao de papeleiras no bairro Brasilia Teimosa,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de instalacao de papeleiras no bairro Caxanga,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de instalacao de papeleiras no bairro Boa Viagem,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de instalacao de papeleiras no bairro Santo Antonio,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza de canal,Alagamentos e drenagem,dados_recife_156
+Macrodrenagem: Limpeza de canal,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canal no bairro Curado,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canal no bairro Dois Unidos,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canal no bairro Jardim Sao Paulo,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canal no bairro Jiquia,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canal no bairro Macaxeira,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canal no bairro Casa Amarela,Alagamentos e drenagem,dados_recife_156
+Limpeza de canaleta,Alagamentos e drenagem,dados_recife_156
+Drenagem: Limpeza de canaleta,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canaleta no bairro Vasco Da Gama,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canaleta no bairro Dois Unidos,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canaleta no bairro Curado,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canaleta no bairro Bongi,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canaleta no bairro Pina,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de canaleta no bairro Alto Jose Do Pinho,Alagamentos e drenagem,dados_recife_156
+Limpeza de escadarias,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza urbana: Limpeza de escadarias,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de escadarias no bairro Nova Descoberta,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de escadarias no bairro Dois Unidos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de escadarias no bairro Jordao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de escadarias no bairro Vasco Da Gama,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de escadarias no bairro Morro Da Conceicao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de escadarias no bairro Passarinho,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza de galerias e valetas,Alagamentos e drenagem,dados_recife_156
+Drenagem: Limpeza de galerias e valetas,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de galerias e valetas no bairro Corrego Do Jenipapo,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de galerias e valetas no bairro Barro,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de galerias e valetas no bairro Bongi,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de galerias e valetas no bairro Santo Amaro,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de galerias e valetas no bairro Campo Grande,Alagamentos e drenagem,dados_recife_156
+Solicitação de limpeza de galerias e valetas no bairro Jiquia,Alagamentos e drenagem,dados_recife_156
+Limpeza de pracas,Coleta de lixo e limpeza urbana,dados_recife_156
+Pracas: Limpeza de pracas,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de pracas no bairro Torre,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de pracas no bairro Jordao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de pracas no bairro Pina,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de pracas no bairro Santo Amaro,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de pracas no bairro Campo Grande,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de limpeza de pracas no bairro Iputinga,Coleta de lixo e limpeza urbana,dados_recife_156
+Luminarias,Iluminação pública,dados_recife_156
+Iluminacao publica: Luminarias,Iluminação pública,dados_recife_156
+Solicitação de luminarias no bairro Varzea,Iluminação pública,dados_recife_156
+Solicitação de luminarias no bairro Jordao,Iluminação pública,dados_recife_156
+Solicitação de luminarias no bairro Sitio Dos Pintos Sao Bras,Iluminação pública,dados_recife_156
+Solicitação de luminarias no bairro Passarinho,Iluminação pública,dados_recife_156
+Solicitação de luminarias no bairro Guabiraba,Iluminação pública,dados_recife_156
+Solicitação de luminarias no bairro Beberibe,Iluminação pública,dados_recife_156
+Manutencao de semaforos,Outros problemas urbanos,dados_recife_156
+Semaforos: Manutencao de semaforos,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao de semaforos no bairro Pina,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao de semaforos no bairro Varzea,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao de semaforos no bairro Iputinga,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao de semaforos no bairro Cordeiro,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao de semaforos no bairro Espinheiro,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao de semaforos no bairro Gracas,Outros problemas urbanos,dados_recife_156
+Manutencao em lampada apagada,Iluminação pública,dados_recife_156
+Iluminacao publica: Manutencao em lampada apagada,Iluminação pública,dados_recife_156
+Solicitação de manutencao em lampada apagada no bairro Bomba Do Hemeterio,Iluminação pública,dados_recife_156
+Solicitação de manutencao em lampada apagada no bairro Nova Descoberta,Iluminação pública,dados_recife_156
+Solicitação de manutencao em lampada apagada no bairro Vasco Da Gama,Iluminação pública,dados_recife_156
+Solicitação de manutencao em lampada apagada no bairro Barro,Iluminação pública,dados_recife_156
+Solicitação de manutencao em lampada apagada no bairro Sitio Dos Pintos Sao Bras,Iluminação pública,dados_recife_156
+Solicitação de manutencao em lampada apagada no bairro Casa Amarela,Iluminação pública,dados_recife_156
+"Manutencao recuperacao de escadaria, canaleta e corrimao",Calçadas e acessibilidade,dados_recife_156
+"Escadaria: Manutencao recuperacao de escadaria, canaleta e corrimao",Calçadas e acessibilidade,dados_recife_156
+"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Coqueiral",Calçadas e acessibilidade,dados_recife_156
+"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Sitio Dos Pintos Sao Bras",Calçadas e acessibilidade,dados_recife_156
+"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Fundao",Calçadas e acessibilidade,dados_recife_156
+"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Nova Descoberta",Calçadas e acessibilidade,dados_recife_156
+"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Dois Unidos",Calçadas e acessibilidade,dados_recife_156
+"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Jordao",Calçadas e acessibilidade,dados_recife_156
+Manutencao recuperacao em muros de arrimo,Outros problemas urbanos,dados_recife_156
+Manut. urbana: Manutencao recuperacao em muros de arrimo,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao recuperacao em muros de arrimo no bairro Dois Unidos,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao recuperacao em muros de arrimo no bairro Cohab Ibura De Cima,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao recuperacao em muros de arrimo no bairro Jordao,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao recuperacao em muros de arrimo no bairro Morro Da Conceicao,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao recuperacao em muros de arrimo no bairro Linha Do Tiro,Outros problemas urbanos,dados_recife_156
+Solicitação de manutencao recuperacao em muros de arrimo no bairro Ibura,Outros problemas urbanos,dados_recife_156
+Operacao tapa-buraco,Buracos e danos nas vias,dados_recife_156
+Pavimentacao: Operacao tapa-buraco,Buracos e danos nas vias,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Monteiro,Buracos e danos nas vias,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Santo Amaro,Buracos e danos nas vias,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Cacote,Buracos e danos nas vias,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Beberibe,Buracos e danos nas vias,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Varzea,Buracos e danos nas vias,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Recife,Buracos e danos nas vias,dados_recife_156
+Poda de arvores,Árvores e áreas públicas,dados_recife_156
+Arborizacao: Poda de arvores,Árvores e áreas públicas,dados_recife_156
+Solicitação de poda de arvores no bairro Curado,Árvores e áreas públicas,dados_recife_156
+Solicitação de poda de arvores no bairro Passarinho,Árvores e áreas públicas,dados_recife_156
+Solicitação de poda de arvores no bairro Jordao,Árvores e áreas públicas,dados_recife_156
+Solicitação de poda de arvores no bairro Rosarinho,Árvores e áreas públicas,dados_recife_156
+Solicitação de poda de arvores no bairro Santo Amaro,Árvores e áreas públicas,dados_recife_156
+Solicitação de poda de arvores no bairro Varzea,Árvores e áreas públicas,dados_recife_156
+Queda de arvore,Árvores e áreas públicas,dados_recife_156
+Arborizacao: Queda de arvore,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda de arvore no bairro Agua Fria,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda de arvore no bairro Pina,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda de arvore no bairro Fundao,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda de arvore no bairro Ilha Do Retiro,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda de arvore no bairro Cordeiro,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda de arvore no bairro Boa Vista,Árvores e áreas públicas,dados_recife_156
+Queda parcial arvore,Árvores e áreas públicas,dados_recife_156
+Arborizacao: Queda parcial arvore,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda parcial arvore no bairro Boa Viagem,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda parcial arvore no bairro Aflitos,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda parcial arvore no bairro Sao Jose,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda parcial arvore no bairro Casa Forte,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda parcial arvore no bairro Casa Amarela,Árvores e áreas públicas,dados_recife_156
+Solicitação de queda parcial arvore no bairro Gracas,Árvores e áreas públicas,dados_recife_156
+Recapeamento asfaltico,Buracos e danos nas vias,dados_recife_156
+Pavimentacao: Recapeamento asfaltico,Buracos e danos nas vias,dados_recife_156
+Solicitação de recapeamento asfaltico no bairro Vasco Da Gama,Buracos e danos nas vias,dados_recife_156
+Solicitação de recapeamento asfaltico no bairro Alto Jose Bonifacio,Buracos e danos nas vias,dados_recife_156
+Solicitação de recapeamento asfaltico no bairro Monteiro,Buracos e danos nas vias,dados_recife_156
+Solicitação de recapeamento asfaltico no bairro Brejo Da Guabiraba,Buracos e danos nas vias,dados_recife_156
+Solicitação de recapeamento asfaltico no bairro Morro Da Conceicao,Buracos e danos nas vias,dados_recife_156
+Solicitação de recapeamento asfaltico no bairro Jordao,Buracos e danos nas vias,dados_recife_156
+Reclamacao limpeza urbana,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza urbana: Reclamacao limpeza urbana,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reclamacao limpeza urbana no bairro Bongi,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reclamacao limpeza urbana no bairro Jordao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reclamacao limpeza urbana no bairro Dois Unidos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reclamacao limpeza urbana no bairro Passarinho,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reclamacao limpeza urbana no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reclamacao limpeza urbana no bairro Arruda,Coleta de lixo e limpeza urbana,dados_recife_156
+Recup. de abatimento galeria,Alagamentos e drenagem,dados_recife_156
+Drenagem: Recup. de abatimento galeria,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup. de abatimento galeria no bairro Beberibe,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup. de abatimento galeria no bairro Dois Unidos,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup. de abatimento galeria no bairro Vasco Da Gama,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup. de abatimento galeria no bairro Cacote,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup. de abatimento galeria no bairro Mangabeira,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup. de abatimento galeria no bairro Ilha Joana Bezerra,Alagamentos e drenagem,dados_recife_156
+Recup.de canaletas de drenagem,Alagamentos e drenagem,dados_recife_156
+Drenagem: Recup.de canaletas de drenagem,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup.de canaletas de drenagem no bairro Pina,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup.de canaletas de drenagem no bairro Mangueira,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup.de canaletas de drenagem no bairro Varzea,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup.de canaletas de drenagem no bairro Jiquia,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup.de canaletas de drenagem no bairro Brejo Da Guabiraba,Alagamentos e drenagem,dados_recife_156
+Solicitação de recup.de canaletas de drenagem no bairro Apipucos,Alagamentos e drenagem,dados_recife_156
+Recup.e manut. de praca,Árvores e áreas públicas,dados_recife_156
+Pracas: Recup.e manut. de praca,Árvores e áreas públicas,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Varzea,Árvores e áreas públicas,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Linha Do Tiro,Árvores e áreas públicas,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Agua Fria,Árvores e áreas públicas,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Fundao,Árvores e áreas públicas,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Porto Da Madeira,Árvores e áreas públicas,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Gracas,Árvores e áreas públicas,dados_recife_156
+Recuperacao de pavimento paralelepipedo,Buracos e danos nas vias,dados_recife_156
+Pavimentacao: Recuperacao de pavimento paralelepipedo,Buracos e danos nas vias,dados_recife_156
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Vasco Da Gama,Buracos e danos nas vias,dados_recife_156
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Monteiro,Buracos e danos nas vias,dados_recife_156
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Dois Unidos,Buracos e danos nas vias,dados_recife_156
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Fundao,Buracos e danos nas vias,dados_recife_156
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Madalena,Buracos e danos nas vias,dados_recife_156
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Ilha Joana Bezerra,Buracos e danos nas vias,dados_recife_156
+Recuperacao e manutencao das calcadas publicas do recife,Calçadas e acessibilidade,dados_recife_156
+Manut. urbana: Recuperacao e manutencao das calcadas publicas do recife,Calçadas e acessibilidade,dados_recife_156
+Solicitação de recuperacao e manutencao das calcadas publicas do recife no bairro Jordao,Calçadas e acessibilidade,dados_recife_156
+Solicitação de recuperacao e manutencao das calcadas publicas do recife no bairro Monteiro,Calçadas e acessibilidade,dados_recife_156
+Solicitação de recuperacao e manutencao das calcadas publicas do recife no bairro Curado,Calçadas e acessibilidade,dados_recife_156
+Solicitação de recuperacao e manutencao das calcadas publicas do recife no bairro Varzea,Calçadas e acessibilidade,dados_recife_156
+Solicitação de recuperacao e manutencao das calcadas publicas do recife no bairro Recife,Calçadas e acessibilidade,dados_recife_156
+Solicitação de recuperacao e manutencao das calcadas publicas do recife no bairro Agua Fria,Calçadas e acessibilidade,dados_recife_156
+Regularizacao de varricao de via ou esvaziar papeleira,Coleta de lixo e limpeza urbana,dados_recife_156
+Fiscalizacao urbana: Regularizacao de varricao de via ou esvaziar papeleira,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Pina,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Boa Viagem,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Ibura,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Jordao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Areias,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Gracas,Coleta de lixo e limpeza urbana,dados_recife_156
+Regularizar coleta domiciliar,Coleta de lixo e limpeza urbana,dados_recife_156
+Coleta urbana: Regularizar coleta domiciliar,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizar coleta domiciliar no bairro Jordao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizar coleta domiciliar no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizar coleta domiciliar no bairro Macaxeira,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizar coleta domiciliar no bairro Dois Unidos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizar coleta domiciliar no bairro Alto Jose Bonifacio,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de regularizar coleta domiciliar no bairro Areias,Coleta de lixo e limpeza urbana,dados_recife_156
+Remocao de animais mortos pequenos,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza urbana: Remocao de animais mortos pequenos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Imbiribeira,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Fundao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Encruzilhada,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Boa Viagem,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Afogados,Coleta de lixo e limpeza urbana,dados_recife_156
+Remocao de entulhos,Coleta de lixo e limpeza urbana,dados_recife_156
+Limpeza urbana: Remocao de entulhos,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de entulhos no bairro Nova Descoberta,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de entulhos no bairro Passarinho,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de entulhos no bairro Barro,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de entulhos no bairro Vasco Da Gama,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de entulhos no bairro Beberibe,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de entulhos no bairro Dois Irmaos,Coleta de lixo e limpeza urbana,dados_recife_156
+Reposicao de luminaria,Iluminação pública,dados_recife_156
+Iluminacao publica: Reposicao de luminaria,Iluminação pública,dados_recife_156
+Solicitação de reposicao de luminaria no bairro Dois Unidos,Iluminação pública,dados_recife_156
+Solicitação de reposicao de luminaria no bairro Guabiraba,Iluminação pública,dados_recife_156
+Solicitação de reposicao de luminaria no bairro Jordao,Iluminação pública,dados_recife_156
+Solicitação de reposicao de luminaria no bairro Passarinho,Iluminação pública,dados_recife_156
+Solicitação de reposicao de luminaria no bairro Boa Viagem,Iluminação pública,dados_recife_156
+Solicitação de reposicao de luminaria no bairro Madalena,Iluminação pública,dados_recife_156
+"Reposicao tampa de poco, galerias,meio fio e pre-moldados",Alagamentos e drenagem,dados_recife_156
+"Drenagem: Reposicao tampa de poco, galerias,meio fio e pre-moldados",Alagamentos e drenagem,dados_recife_156
+"Solicitação de reposicao tampa de poco, galerias,meio fio e pre-moldados no bairro Santo Amaro",Alagamentos e drenagem,dados_recife_156
+"Solicitação de reposicao tampa de poco, galerias,meio fio e pre-moldados no bairro Cohab Ibura De Cima",Alagamentos e drenagem,dados_recife_156
+"Solicitação de reposicao tampa de poco, galerias,meio fio e pre-moldados no bairro Vasco Da Gama",Alagamentos e drenagem,dados_recife_156
+"Solicitação de reposicao tampa de poco, galerias,meio fio e pre-moldados no bairro San Martin",Alagamentos e drenagem,dados_recife_156
+"Solicitação de reposicao tampa de poco, galerias,meio fio e pre-moldados no bairro Pina",Alagamentos e drenagem,dados_recife_156
+"Solicitação de reposicao tampa de poco, galerias,meio fio e pre-moldados no bairro Macaxeira",Alagamentos e drenagem,dados_recife_156
+Terraplanagem de ruas,Buracos e danos nas vias,dados_recife_156
+Pavimentacao: Terraplanagem de ruas,Buracos e danos nas vias,dados_recife_156
+Solicitação de terraplanagem de ruas no bairro Afogados,Buracos e danos nas vias,dados_recife_156
+Solicitação de terraplanagem de ruas no bairro Cacote,Buracos e danos nas vias,dados_recife_156
+Solicitação de terraplanagem de ruas no bairro Imbiribeira,Buracos e danos nas vias,dados_recife_156
+Solicitação de terraplanagem de ruas no bairro Prado,Buracos e danos nas vias,dados_recife_156
+Solicitação de terraplanagem de ruas no bairro Iputinga,Buracos e danos nas vias,dados_recife_156
+Solicitação de terraplanagem de ruas no bairro Varzea,Buracos e danos nas vias,dados_recife_156
+Vistoria de arvores,Árvores e áreas públicas,dados_recife_156
+Arborizacao: Vistoria de arvores,Árvores e áreas públicas,dados_recife_156
+Solicitação de vistoria de arvores no bairro Cohab Ibura De Cima,Árvores e áreas públicas,dados_recife_156
+Solicitação de vistoria de arvores no bairro Dois Unidos,Árvores e áreas públicas,dados_recife_156
+Solicitação de vistoria de arvores no bairro Curado,Árvores e áreas públicas,dados_recife_156
+Solicitação de vistoria de arvores no bairro Jordao,Árvores e áreas públicas,dados_recife_156
+Solicitação de vistoria de arvores no bairro Jiquia,Árvores e áreas públicas,dados_recife_156
+Solicitação de vistoria de arvores no bairro Nova Descoberta,Árvores e áreas públicas,dados_recife_156

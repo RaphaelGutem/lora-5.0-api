@@ -1,0 +1,24 @@
+{
+  "winner": "Abordagem A (TF-IDF + Regressão Logística)",
+  "random_state": 42,
+  "train_samples": 268,
+  "val_samples": 58,
+  "results": [
+    {
+      "model_name": "Abordagem A (TF-IDF + Regressão Logística)",
+      "accuracy": 0.9138,
+      "precision_macro": 0.8933,
+      "recall_macro": 0.9203,
+      "f1_macro": 0.8885,
+      "avg_inference_ms": 0.1212
+    },
+    {
+      "model_name": "Abordagem B (Embeddings LSA + Regressão Logística)",
+      "accuracy": 0.8966,
+      "precision_macro": 0.8533,
+      "recall_macro": 0.8891,
+      "f1_macro": 0.8358,
+      "avg_inference_ms": 0.1445
+    }
+  ]
+}

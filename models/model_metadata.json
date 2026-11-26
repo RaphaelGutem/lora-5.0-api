@@ -1,0 +1,11 @@
+{
+  "test_samples": 58,
+  "accuracy": 0.8621,
+  "precision_macro": 0.8703,
+  "recall_macro": 0.8373,
+  "f1_macro": 0.842,
+  "confidence_thresholds": {
+    "high": 0.56,
+    "intermediate": 0.37
+  }
+}
