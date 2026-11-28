@@ -1,59 +1,115 @@
 texto,categoria,origem
-vazamento constante de água servida e esgoto na ladeira,Saneamento e esgoto,coleta_academica_inicial
-"Denuncias: Denuncia de arboviroses (dengue, chikungunya, zika virus)",Outros problemas urbanos,dados_recife_156
-Solicitação de manutencao recuperacao em muros de arrimo no bairro Morro Da Conceicao,Outros problemas urbanos,dados_recife_156
-Solicitação de erradicacao de arvores no bairro Boa Viagem,Árvores e áreas públicas,dados_recife_156
-"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Fundao",Calçadas e acessibilidade,dados_recife_156
-Solicitação de instalacao de papeleiras no bairro Guabiraba,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de recup.de canaletas de drenagem no bairro Apipucos,Alagamentos e drenagem,dados_recife_156
-semáforo travado no sinal vermelho causando congestionamento enorme,Outros problemas urbanos,coleta_academica_inicial
+Reclamação na ouvidoria (CTTU) sobre faixa de pedestre,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Solicitação de recup.e manut. de praca no bairro Agua Fria,Árvores e áreas públicas,dados_recife_156
+Solicitação de pintura de meio fio no bairro Cohab Ibura De Cima,Outros problemas urbanos,dados_recife_156
 canaleta de drenagem quebrada e cheia de lama impedindo a água passar,Alagamentos e drenagem,coleta_academica_inicial
-Solicitação de luminarias no bairro Varzea,Iluminação pública,dados_recife_156
-Manut. urbana: Recuperacao e manutencao das calcadas publicas do recife,Calçadas e acessibilidade,dados_recife_156
-Solicitação de erradicacao de arvores no bairro Porto Da Madeira,Árvores e áreas públicas,dados_recife_156
-Solicitação de operacao tapa-buraco no bairro Recife,Buracos e danos nas vias,dados_recife_156
-Pavimentacao: Operacao tapa-buraco,Buracos e danos nas vias,dados_recife_156
-Solicitação de fiscalizacao de descarte irregular de poda no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de regularizar coleta domiciliar no bairro Alto Jose Bonifacio,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de limpeza de pracas no bairro Jordao,Coleta de lixo e limpeza urbana,dados_recife_156
-"Solicitação de denuncia de arboviroses (dengue, chikungunya, zika virus) no bairro Santo Amaro",Outros problemas urbanos,dados_recife_156
-"Solicitação de reposicao tampa de poco, galerias,meio fio e pre-moldados no bairro Pina",Alagamentos e drenagem,dados_recife_156
-o passeio público tá destruído pelas raízes e obriga o pedestre a andar na pista,Calçadas e acessibilidade,coleta_academica_inicial
-Solicitação de fiscalizacao de descarte irregular de poda no bairro Sao Jose,Coleta de lixo e limpeza urbana,dados_recife_156
-"Solicitação de manutencao recuperacao de escadaria, canaleta e corrimao no bairro Coqueiral",Calçadas e acessibilidade,dados_recife_156
-calçamento de paralelepípedo todo afundado e solto na avenida,Buracos e danos nas vias,coleta_academica_inicial
-Solicitação de operacao tapa-buraco no bairro Santo Amaro,Buracos e danos nas vias,dados_recife_156
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Areias,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de terraplanagem de ruas no bairro Imbiribeira,Buracos e danos nas vias,dados_recife_156
-Recup.e manut. de praca,Árvores e áreas públicas,dados_recife_156
-Solicitação de vistoria de arvores no bairro Jiquia,Árvores e áreas públicas,dados_recife_156
-Solicitação de erradicacao de arvores no bairro Parnamirim,Árvores e áreas públicas,dados_recife_156
-Limpeza urbana: Remocao de entulhos,Coleta de lixo e limpeza urbana,dados_recife_156
-Manut. urbana: Manutencao recuperacao em muros de arrimo,Outros problemas urbanos,dados_recife_156
-Solicitação de limpeza de escadarias no bairro Nova Descoberta,Coleta de lixo e limpeza urbana,dados_recife_156
-equipamentos da academia da cidade na praça estão todos danificados,Árvores e áreas públicas,coleta_academica_inicial
-Solicitação de manutencao em lampada apagada no bairro Casa Amarela,Iluminação pública,dados_recife_156
-Solicitação de limpeza de canaleta no bairro Pina,Alagamentos e drenagem,dados_recife_156
-Solicitação de operacao tapa-buraco no bairro Varzea,Buracos e danos nas vias,dados_recife_156
-tronco de árvore caída obstruindo metade da via desde a ventania de ontem,Árvores e áreas públicas,coleta_academica_inicial
-Solicitação de limpeza de galerias e valetas no bairro Jiquia,Alagamentos e drenagem,dados_recife_156
-Solicitação de acender circuito no bairro Vasco Da Gama,Iluminação pública,dados_recife_156
-Solicitação de instalacao de papeleiras no bairro Ilha Joana Bezerra,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de regularizar coleta domiciliar no bairro Dois Unidos,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de implantacao de poste no bairro Nova Descoberta,Iluminação pública,dados_recife_156
-Solicitação de erradicacao ponto critico lixo - acao socioambiental no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de reposicao de luminaria no bairro Madalena,Iluminação pública,dados_recife_156
-tem um lixão clandestino se formando no terreno baldio com muito mau cheiro,Coleta de lixo e limpeza urbana,coleta_academica_inicial
-Solicitação de capinacao em via pavimentada no bairro Brasilia Teimosa,Coleta de lixo e limpeza urbana,dados_recife_156
-uma árvore enorme caiu na rua e bloqueou a passagem dos carros,Árvores e áreas públicas,coleta_academica_inicial
-Solicitação de remocao de entulhos no bairro Passarinho,Coleta de lixo e limpeza urbana,dados_recife_156
-Solicitação de recapeamento asfaltico no bairro Brejo Da Guabiraba,Buracos e danos nas vias,dados_recife_156
-Macrodrenagem: Limpeza de canal,Alagamentos e drenagem,dados_recife_156
-Solicitação de limpeza de canal no bairro Casa Amarela,Alagamentos e drenagem,dados_recife_156
-Solicitação de limpeza de galerias e valetas no bairro Campo Grande,Alagamentos e drenagem,dados_recife_156
-Solicitação de reclamacao limpeza urbana no bairro Bongi,Coleta de lixo e limpeza urbana,dados_recife_156
-lâmpada do poste queimou depois da chuva de ontem,Iluminação pública,coleta_academica_inicial
+tem um esgoto estourado correndo a céu aberto no meio da rua,Saneamento e esgoto,coleta_academica_inicial
+Arborizacao: Queda parcial arvore,Árvores e áreas públicas,dados_recife_156
+Reclamação na ouvidoria (Emlurb) sobre praça,Árvores e áreas públicas,ouvidoria_recife_2024_2025
+Iluminacao publica: Apagar circuito,Iluminação pública,dados_recife_156
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Monteiro,Buracos e danos nas vias,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Fundao,Árvores e áreas públicas,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Cohab Ibura De Cima,Coleta de lixo e limpeza urbana,dados_recife_156
+o bueiro de esgoto tá transbordando água suja e fedendo muito,Saneamento e esgoto,coleta_academica_inicial
+Construção Irregular - Secretaria de Política Urbana e Licenciamento,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Reclamação na ouvidoria (Secretaria de Política Urbana e Licenciamento) sobre construção irregular,Outros problemas urbanos,ouvidoria_recife_2024_2025
+o asfalto cedeu perto da esquina e ta abrindo uma cratera,Buracos e danos nas vias,coleta_academica_inicial
+Solicitação de apagar lampada no bairro Nova Descoberta,Iluminação pública,dados_recife_156
+Solicitação de recup.e manut. de praca no bairro Linha Do Tiro,Árvores e áreas públicas,dados_recife_156
+Denuncia para remocao de veiculo abandonado,Outros problemas urbanos,dados_recife_156
+Solicitação de recup. de canaleta de escadaria no bairro Dois Unidos,Calçadas e acessibilidade,dados_recife_156
+Denúncia na ouvidoria (Emlurb) sobre desobstrução,Alagamentos e drenagem,ouvidoria_recife_2024_2025
+Solicitação de manutencao de semaforos no bairro Iputinga,Outros problemas urbanos,dados_recife_156
+Solicitação de manut. em campos quadras poliesportivas no bairro Cohab Ibura De Cima,Árvores e áreas públicas,dados_recife_156
+Sugestão na ouvidoria (Emlurb) sobre manutenção e limpeza urbana,Coleta de lixo e limpeza urbana,ouvidoria_recife_2024_2025
+semáforo travado no sinal vermelho causando congestionamento enorme,Outros problemas urbanos,coleta_academica_inicial
+Pracas: Recup.e manut. de praca,Árvores e áreas públicas,dados_recife_156
+Limpeza urbana: Remocao de poda do cidadao,Coleta de lixo e limpeza urbana,dados_recife_156
 Solicitação de manutencao em lampada apagada no bairro Nova Descoberta,Iluminação pública,dados_recife_156
+Informação na ouvidoria (CTTU) sobre lombada,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Solicitação de posicionar luminaria no bairro Cohab Ibura De Cima,Iluminação pública,dados_recife_156
+Solicitação de limpeza de ruas - eventos no bairro Santo Amaro,Coleta de lixo e limpeza urbana,dados_recife_156
+Denúncia na ouvidoria (Secretaria-executiva de Controle e Fiscalização Ambiental) sobre saneamento,Saneamento e esgoto,ouvidoria_recife_2024_2025
+Solicitação de remocao de areia ou barro de enxurrada no bairro Cohab Ibura De Cima,Alagamentos e drenagem,dados_recife_156
+Solicitação de reposicao vao de rede no bairro Recife,Iluminação pública,dados_recife_156
+Remocao de animais mortos de grande porte,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Fundao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reg. coleta seletiva no bairro Varzea,Coleta de lixo e limpeza urbana,dados_recife_156
+Poste: Implantacao de poste,Iluminação pública,dados_recife_156
+Informação na ouvidoria (Emlurb) sobre capinação,Coleta de lixo e limpeza urbana,ouvidoria_recife_2024_2025
+Arborizacao: Destoca de arvore,Árvores e áreas públicas,dados_recife_156
+Denúncia na ouvidoria (Secretaria de Ordem Pública e Segurança) sobre acessibilidade,Calçadas e acessibilidade,ouvidoria_recife_2024_2025
+Solicitação de reg. coleta seletiva no bairro Gracas,Coleta de lixo e limpeza urbana,dados_recife_156
+o caminhão do lixo não passou essa semana e as sacolas tão acumulando,Coleta de lixo e limpeza urbana,coleta_academica_inicial
+Informação na ouvidoria (Secretaria de Ordem Pública e Segurança) sobre construção irregular,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Solicitação de capinacao em via nao pavimentada no bairro Bongi,Coleta de lixo e limpeza urbana,dados_recife_156
+Coleta de Lixo - Emlurb,Coleta de lixo e limpeza urbana,ouvidoria_recife_2024_2025
+Informação na ouvidoria (Secretaria de Política Urbana e Licenciamento) sobre acessibilidade,Calçadas e acessibilidade,ouvidoria_recife_2024_2025
+Denúncia na ouvidoria (Secretaria de Ordem Pública e Segurança) sobre imóvel abandonado,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Solicitação de luminarias no bairro Jordao,Iluminação pública,dados_recife_156
+Solicitação de apagar lampada no bairro Coqueiral,Iluminação pública,dados_recife_156
+tem um buraco gigante no meio da rua que quase quebrou a roda do meu carro,Buracos e danos nas vias,coleta_academica_inicial
+Manut. urbana: Manutencao recuperacao de pontes e viadutos da cidade do recife,Outros problemas urbanos,dados_recife_156
+Parques - Emlurb,Árvores e áreas públicas,ouvidoria_recife_2024_2025
+Solicitação de limpeza de galerias e valetas no bairro Corrego Do Jenipapo,Alagamentos e drenagem,dados_recife_156
+Denuncia veiculo: Denuncia para remocao de veiculo abandonado,Outros problemas urbanos,dados_recife_156
+o semáforo do cruzamento tá apagado e quase teve batida agora pouco,Outros problemas urbanos,coleta_academica_inicial
+falta rebaixamento de guia na faixa de pedestres para pessoas com deficiência,Calçadas e acessibilidade,coleta_academica_inicial
+Pavimentacao: Terraplanagem de ruas,Buracos e danos nas vias,dados_recife_156
+Solicitação de vistoria de arvores no bairro Curado,Árvores e áreas públicas,dados_recife_156
+Macrodrenagem: Limpeza de canal,Alagamentos e drenagem,dados_recife_156
+Denúncia na ouvidoria (Secretaria de Ordem Pública e Segurança) sobre construção irregular,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Solicitação de erradicacao de arvores no bairro Boa Viagem,Árvores e áreas públicas,dados_recife_156
+Solicitação de fiscalizacao de descarte irregular de poda no bairro Boa Viagem,Coleta de lixo e limpeza urbana,dados_recife_156
+a luz do poste acende de dia e fica apagada de noite,Iluminação pública,coleta_academica_inicial
+Solicitação de manutencao de semaforos no bairro Pina,Outros problemas urbanos,dados_recife_156
+Solicitação de remocao de entulhos no bairro Barro,Coleta de lixo e limpeza urbana,dados_recife_156
+Reclamação na ouvidoria (CTTU) sobre carro abandonado,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Solicitação na ouvidoria (Emlurb) sobre iluminação pública,Iluminação pública,ouvidoria_recife_2024_2025
+Solicitação de recup. em pav de concreto no bairro Torroes,Buracos e danos nas vias,dados_recife_156
+Solicitação de recuperacao e manutencao das calcadas publicas do recife no bairro Curado,Calçadas e acessibilidade,dados_recife_156
+Solicitação de dano causado limpeza urbana no bairro Mangueira,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de remocao de animais mortos pequenos no bairro Boa Viagem,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de manutencao recuperacao de equipamentos e proprios municipais no bairro Derby,Outros problemas urbanos,dados_recife_156
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Boa Viagem,Outros problemas urbanos,dados_recife_156
+Arborizacao: Erradicacao de arvores,Árvores e áreas públicas,dados_recife_156
 Reposicao de luminaria,Iluminação pública,dados_recife_156
+passeio estreito e todo irregular impedindo passagem de carrinho de bebê,Calçadas e acessibilidade,coleta_academica_inicial
+Solicitação de reclamacoes de pracas e parques no bairro Derby,Árvores e áreas públicas,dados_recife_156
+Solicitação de limpeza de canaleta no bairro Bongi,Alagamentos e drenagem,dados_recife_156
+Solicitação de manutencao recuperacao de pontes e viadutos da cidade do recife no bairro Alto Jose Bonifacio,Outros problemas urbanos,dados_recife_156
+Solicitação na ouvidoria (Emlurb) sobre parques,Árvores e áreas públicas,ouvidoria_recife_2024_2025
+o canal tá assoreado e cheio de sujeira precisando de limpeza pra não transbordar,Alagamentos e drenagem,coleta_academica_inicial
+Denúncia na ouvidoria (Emlurb) sobre coleta de lixo,Coleta de lixo e limpeza urbana,ouvidoria_recife_2024_2025
+Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Ibura,Coleta de lixo e limpeza urbana,dados_recife_156
+Manutencao recuperacao de pontes e viadutos da cidade do recife,Outros problemas urbanos,dados_recife_156
+Sugestão na ouvidoria (Emlurb) sobre recapeamento,Buracos e danos nas vias,ouvidoria_recife_2024_2025
+Remocao de poda do cidadao,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reclamacoes de pracas e parques no bairro Pina,Árvores e áreas públicas,dados_recife_156
 Solicitação de recup. de abatimento galeria no bairro Vasco Da Gama,Alagamentos e drenagem,dados_recife_156
-Regularizacao de varricao de via ou esvaziar papeleira,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de reposicao vao de rede no bairro Boa Viagem,Iluminação pública,dados_recife_156
+Solicitação de destoca de arvore no bairro Torroes,Árvores e áreas públicas,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Beberibe,Buracos e danos nas vias,dados_recife_156
+Solicitação de obras de requalificacao da drenagem urbana no bairro Cohab Ibura De Cima,Alagamentos e drenagem,dados_recife_156
+Solicitação de reg. coleta seletiva no bairro Tejipio,Coleta de lixo e limpeza urbana,dados_recife_156
+tem um lixão clandestino se formando no terreno baldio com muito mau cheiro,Coleta de lixo e limpeza urbana,coleta_academica_inicial
+Solicitação na ouvidoria (Secretaria de Direitos Humanos e Juventude) sobre acessibilidade,Calçadas e acessibilidade,ouvidoria_recife_2024_2025
+Fiscalizacao urbana: Regularizacao de varricao de via ou esvaziar papeleira,Coleta de lixo e limpeza urbana,dados_recife_156
+Crime Ambiental - Secretaria de Meio Ambiente e Sustentabilidade,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Denúncia na ouvidoria (Emlurb) sobre iluminação pública,Iluminação pública,ouvidoria_recife_2024_2025
+Solicitação de manutencao recuperacao em muros de arrimo no bairro Cohab Ibura De Cima,Outros problemas urbanos,dados_recife_156
+Solicitação de recup.de canaletas de drenagem no bairro Mangueira,Alagamentos e drenagem,dados_recife_156
+Solicitação de manutencao recuperacao de parede de canais no bairro Ibura,Alagamentos e drenagem,dados_recife_156
+Solicitação de fiscalizacao em terreno irregular no bairro Varzea,Outros problemas urbanos,dados_recife_156
+Solicitação de limpeza de escadarias no bairro Vasco Da Gama,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de capinacao em via pavimentada no bairro Campo Grande,Coleta de lixo e limpeza urbana,dados_recife_156
+Remocao de entulhos,Coleta de lixo e limpeza urbana,dados_recife_156
+Sementeira: Plantio de arvores ou arbusto,Árvores e áreas públicas,dados_recife_156
+Instalacao de contenedores de lixo,Coleta de lixo e limpeza urbana,dados_recife_156
+Solicitação de manut. e recup. de banheiros publicos no bairro Cohab Ibura De Cima,Outros problemas urbanos,dados_recife_156
+Solicitação de capinacao de pracas areas verd no bairro Poco,Árvores e áreas públicas,dados_recife_156
+Solicitação de operacao tapa-buraco no bairro Santo Amaro,Buracos e danos nas vias,dados_recife_156
+Elogio na ouvidoria (Emlurb) sobre praça,Árvores e áreas públicas,ouvidoria_recife_2024_2025
+Reclamacao contenedor-cacamba estacionaria,Outros problemas urbanos,dados_recife_156
+Denúncia na ouvidoria (CTTU) sobre semáforo,Outros problemas urbanos,ouvidoria_recife_2024_2025
+Solicitação de recuperacao de pavimento paralelepipedo no bairro Dois Unidos,Buracos e danos nas vias,dados_recife_156

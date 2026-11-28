@@ -1,0 +1,44 @@
+[
+  {
+    "texto": "a rua ta cheia de buraqueira e quando chove ninguém vê nada",
+    "origem": "coleta_academica_inicial",
+    "categoria_esperada": "Buracos e danos nas vias",
+    "categoria_prevista": "Alagamentos e drenagem",
+    "confianca": 0.4449
+  },
+  {
+    "texto": "tampa do esgoto quebrada e vazando água contaminada sem parar",
+    "origem": "coleta_academica_inicial",
+    "categoria_esperada": "Saneamento e esgoto",
+    "categoria_prevista": "Iluminação pública",
+    "confianca": 0.2941
+  },
+  {
+    "texto": "tem um cachorro morto na beira da avenida precisando de remoção urgente",
+    "origem": "coleta_academica_inicial",
+    "categoria_esperada": "Coleta de lixo e limpeza urbana",
+    "categoria_prevista": "Buracos e danos nas vias",
+    "confianca": 0.2801
+  },
+  {
+    "texto": "sinalização horizontal da faixa de pedestres totalmente apagada na frente da escola",
+    "origem": "coleta_academica_inicial",
+    "categoria_esperada": "Outros problemas urbanos",
+    "categoria_prevista": "Iluminação pública",
+    "confianca": 0.4723
+  },
+  {
+    "texto": "calçada obstruída e com buraco fundo onde uma senhora tropeçou ontem",
+    "origem": "coleta_academica_inicial",
+    "categoria_esperada": "Calçadas e acessibilidade",
+    "categoria_prevista": "Buracos e danos nas vias",
+    "confianca": 0.5678
+  },
+  {
+    "texto": "Solicitação de remocao de entulhos no bairro Vasco Da Gama",
+    "origem": "dados_recife_156",
+    "categoria_esperada": "Coleta de lixo e limpeza urbana",
+    "categoria_prevista": "Alagamentos e drenagem",
+    "confianca": 0.702
+  }
+]

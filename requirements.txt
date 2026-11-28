@@ -7,3 +7,9 @@ python-dotenv
 psutil
 pytest
 pytest-asyncio
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+seaborn

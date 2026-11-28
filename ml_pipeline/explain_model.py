@@ -1,28 +1,42 @@
 ﻿import joblib
+import numpy as np
 import pandas as pd
-from sklearn.metrics import classification_report
+from sklearn.metrics import classification_report, confusion_matrix, f1_score
 
-pipeline = joblib.load("models/lora_classifier.joblib")
-train_df = pd.read_csv("data/processed/train.csv")
-val_df = pd.read_csv("data/processed/val.csv")
-test_df = pd.read_csv("data/processed/test.csv")
 
-print("=== LORA 5.0 - RELATORIO DE EXPLICABILIDADE E METRICAS ===")
-print(f"Dataset: {len(train_df)+len(val_df)+len(test_df)} registros (Treino: {len(train_df)} | Validacao: {len(val_df)} | Teste: {len(test_df)})\n")
+def main() -> None:
+    model = joblib.load("models/lora_classifier.joblib")
+    train_df = pd.read_csv("data/processed/train.csv", encoding="utf-8")
+    val_df = pd.read_csv("data/processed/val.csv", encoding="utf-8")
+    test_df = pd.read_csv("data/processed/test.csv", encoding="utf-8")
 
-vectorizer = pipeline.named_steps.get("tfidf") or pipeline.steps[0][1]
-clf = pipeline.named_steps.get("clf") or pipeline.steps[-1][1]
-feature_names = vectorizer.get_feature_names_out()
+    print("=== 1. PARTICIONAMENTO DOS DADOS ===")
+    print(f"Treino (Balanceado com Oversampling): {len(train_df)} | Validação: {len(val_df)} | Teste: {len(test_df)}")
 
-print("--- PARAMETROS EXPLICATIVOS (TOP 6 PESOS POR CLASSE) ---")
-for idx, category in enumerate(clf.classes_):
-    top_indices = clf.coef_[idx].argsort()[-6:][::-1]
-    top_terms = [f"{feature_names[i]} ({clf.coef_[idx][i]:+.2f})" for i in top_indices]
-    print(f"* {category}: {', '.join(top_terms)}")
+    y_test = test_df["categoria"]
+    y_pred = model.predict(test_df["texto"])
+    labels = sorted(y_test.unique())
 
-text_col = "text" if "text" in test_df.columns else test_df.columns[0]
-label_col = "category" if "category" in test_df.columns else ("label" if "label" in test_df.columns else test_df.columns[1])
-y_pred = pipeline.predict(test_df[text_col])
+    print("\n=== 2. DESEMPENHO NO CONJUNTO DE TESTE ISOLADO ===")
+    print(f"F1-Score Macro: {f1_score(y_test, y_pred, average='macro'):.4f}")
+    print(classification_report(y_test, y_pred, zero_division=0))
 
-print(f"\n--- METRICAS NO TESTE ISOLADO (n={len(test_df)}) ---")
-print(classification_report(test_df[label_col], y_pred, digits=4))
+    print("=== 3. MATRIZ DE CONFUSÃO (TESTE) ===")
+    cm_df = pd.DataFrame(confusion_matrix(y_test, y_pred, labels=labels), index=labels, columns=labels)
+    print(cm_df.to_string())
+
+    # Extrai o pipeline base do primeiro fold calibrado para inspeção dos pesos TF-IDF + Regressão Logística
+    base_pipe = model.calibrated_classifiers_[0].estimator
+    tfidf = base_pipe.named_steps["tfidf"]
+    clf = base_pipe.named_steps["clf"]
+    feature_names = np.array(tfidf.get_feature_names_out())
+
+    print("\n=== 4. PALAVRAS-CHAVE MAIS RELEVANTES POR CATEGORIA (PESOS DO MODELO) ===")
+    for idx, category in enumerate(clf.classes_):
+        top_indices = np.argsort(clf.coef_[idx])[-6:][::-1]
+        top_terms = [f"{feature_names[i]} ({clf.coef_[idx][i]:.2f})" for i in top_indices]
+        print(f"- {category}: {', '.join(top_terms)}")
+
+
+if __name__ == "__main__":
+    main()

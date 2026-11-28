@@ -1,24 +1,40 @@
 {
-  "winner": "Abordagem A (TF-IDF + Regressão Logística)",
+  "winner": "Regressão Logística (TF-IDF + Calibração Platt)",
   "random_state": 42,
-  "train_samples": 268,
-  "val_samples": 58,
+  "train_samples": 976,
+  "val_samples": 114,
   "results": [
     {
-      "model_name": "Abordagem A (TF-IDF + Regressão Logística)",
-      "accuracy": 0.9138,
-      "precision_macro": 0.8933,
-      "recall_macro": 0.9203,
-      "f1_macro": 0.8885,
-      "avg_inference_ms": 0.1212
+      "model_name": "Regressão Logística (TF-IDF + Calibração Platt)",
+      "accuracy": 0.9474,
+      "precision_macro": 0.9494,
+      "recall_macro": 0.9122,
+      "f1_macro": 0.9255,
+      "avg_inference_ms": 0.2091
     },
     {
-      "model_name": "Abordagem B (Embeddings LSA + Regressão Logística)",
-      "accuracy": 0.8966,
-      "precision_macro": 0.8533,
-      "recall_macro": 0.8891,
-      "f1_macro": 0.8358,
-      "avg_inference_ms": 0.1445
+      "model_name": "SVM Linear Calibrado (TF-IDF + LinearSVC)",
+      "accuracy": 0.9386,
+      "precision_macro": 0.9452,
+      "recall_macro": 0.8917,
+      "f1_macro": 0.9116,
+      "avg_inference_ms": 0.2427
+    },
+    {
+      "model_name": "Multinomial Naive Bayes (TF-IDF + NB)",
+      "accuracy": 0.8947,
+      "precision_macro": 0.853,
+      "recall_macro": 0.8475,
+      "f1_macro": 0.847,
+      "avg_inference_ms": 0.0205
+    },
+    {
+      "model_name": "Random Forest (TF-IDF + 50 Árvores)",
+      "accuracy": 0.886,
+      "precision_macro": 0.9081,
+      "recall_macro": 0.8988,
+      "f1_macro": 0.9003,
+      "avg_inference_ms": 0.4935
     }
   ]
 }
