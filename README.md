@@ -7,7 +7,7 @@ Microsservico independente em **Python (FastAPI)** responsavel pelo processament
 ## 1. Tecnologias Utilizadas
 
 - **API e Servidor Web:** Python 3.14, FastAPI, Uvicorn e Pydantic (validacao estrita de contratos JSON).
-- **Machine Learning e NLP:** Scikit-learn (TfidfVectorizer + LogisticRegression com Calibracao Platt, LinearSVC, MultinomialNB, RandomForestClassifier), NumPy, Pandas, Matplotlib, Seaborn e Joblib.
+- **Machine Learning e NLP:** Scikit-learn (TfidfVectorizer + LinearSVC com Calibracao Platt pos-oversampling, LogisticRegression, MultinomialNB, RandomForestClassifier), NumPy, Pandas, Matplotlib, Seaborn e Joblib.
 - **Engenharia de Software e Qualidade:** Pytest e HTTPX (testes assincronos de fluxo ponta a ponta), psutil (monitoramento de memoria) e logging estruturado em JSON.
 - **Arquitetura Hibrida:** Combinacao de classificacao supervisionada calibrada (ML), extracao deterministica de entidades via expressoes regulares (NLP), maquina de estados finitos e fallback textual deterministico (com suporte opcional a LLM externo).
 
@@ -16,23 +16,23 @@ Microsservico independente em **Python (FastAPI)** responsavel pelo processament
 ## 2. Como a Arquitetura Funciona
 
 1. **Classificacao Supervisionada Calibrada (app/nlp/classifier.py):**
-   - O texto do cidadao e vetorizado com **TF-IDF** (unigramas e bigramas, sublinear_tf=True) e classificado por **Regressao Logistica com Calibracao Platt (CalibratedClassifierCV, sigmoid)** nas 8 categorias oficiais (*Buracos e danos nas vias*, *Iluminacao publica*, *Coleta de lixo e limpeza urbana*, *Saneamento e esgoto*, *Alagamentos e drenagem*, *Calcadas e acessibilidade*, *Arvores e areas publicas* e *Outros problemas urbanos*).
-   - **Limiares Estatisticos Calibrados na Validacao:**
-     - **Alta (>= 0,40):** Avanca diretamente para a coleta de detalhes (precisao de 97,25% nesta faixa na validacao).
-     - **Intermediaria (0,20 a 0,39):** Pede confirmacao explicita da categoria ao usuario antes de prosseguir.
-     - **Baixa (< 0,20):** Solicita reformulacao do relato; apos 2 tentativas sem sucesso, encaminha para triagem humana (HUMAN_ESCALATION).
+   - O texto do cidadao e vetorizado com **TF-IDF** (unigramas e bigramas, `max_features=4000`, `sublinear_tf=True`) e classificado por **SVM Linear Calibrado (LinearSVC + CalibratedClassifierCV, metodo sigmoid)** nas 8 categorias oficiais (*Buracos e danos nas vias*, *Iluminacao publica*, *Coleta de lixo e limpeza urbana*, *Saneamento e esgoto*, *Alagamentos e drenagem*, *Calcadas e acessibilidade*, *Arvores e areas publicas* e *Outros problemas urbanos*).
+   - **Limiares Estatisticos Calibrados na Validacao (apos ajuste de prior shift):**
+     - **Alta (>= 0,65):** Avanca diretamente para a coleta de detalhes (precisao de **100,00%** nesta faixa no teste isolado, cobrindo 34/90 amostras).
+     - **Intermediaria (0,50 a 0,64):** Pede confirmacao explicita da categoria ao usuario antes de prosseguir (cobrindo 22/90 amostras no teste).
+     - **Baixa (< 0,50):** Solicita reformulacao do relato; apos 2 tentativas sem sucesso, encaminha para triagem humana (`HUMAN_ESCALATION`, cobrindo 34/90 amostras ambiguas no teste).
 
 2. **Extracao de Entidades e Regras Deterministicas (app/nlp/extractor.py e rules.py):**
-   - Extrai automaticamente logradouro/endereco, ponto de referencia, tempo de ocorrencia e codigos de protocolo (URB-YYYY-XXXX).
+   - Extrai automaticamente logradouro/endereco, ponto de referencia, tempo de ocorrencia e codigos de protocolo (`URB-YYYY-XXXX`).
    - Calcula a prioridade sugerida (**Urgente**, **Alta**, **Media** ou **Baixa**) por regras explicitas de risco e categoria, sem depender de modelos generativos.
    - Valida consentimento explicito antes de vincular coordenadas GPS do dispositivo ao rascunho.
 
 3. **Orquestracao e Sessao (app/nlp/orchestrator.py e app/session/manager.py):**
-   - Gerencia o estado da conversa em memoria (GREETING -> CLASSIFYING -> CONFIRMING_CATEGORY -> COLLECTING_DETAILS -> CONFIRMING_REPORT -> CLOSED / TRACKING).
-   - Garante isolamento de sessao por authenticated_user_id (retornando HTTP 403 em tentativas de acesso cruzado) e expiracao automatica por TTL.
+   - Gerencia o estado da conversa em memoria (`GREETING -> CLASSIFYING -> CONFIRMING_CATEGORY -> COLLECTING_DETAILS -> CONFIRMING_REPORT -> CLOSED / TRACKING`).
+   - Garante isolamento de sessao por `authenticated_user_id` (retornando HTTP 403 em tentativas de acesso cruzado) e expiracao automatica por TTL.
 
 4. **Pipeline Reproduzivel em Um Comando (ml_pipeline/run_all.py):**
-   - Executa em sequencia: consolidacao de dados oficiais + deduplicacao + oversampling exclusivo no treino (prepare_dataset.py), benchmark comparativo entre 4 classificadores (train_compare.py), calibracao de limiares + avaliacao no teste isolado + analise automatica de erros (evaluate.py) e teste de robustez semantica com parafrases ineditas.
+   - Executa em sequencia: consolidacao de dados oficiais + deduplicacao + particao agrupada sem vazamento de template + oversampling exclusivo no treino (`prepare_dataset.py`), benchmark comparativo entre 4 classificadores + calibracao pos-oversampling (`train_compare.py`), calibracao de limiares + avaliacao no teste isolado + analise automatica de erros (`evaluate.py`) e suite de robustez semantica com 30 casos reais.
 
 ---
 
@@ -50,7 +50,7 @@ Microsservico independente em **Python (FastAPI)** responsavel pelo processament
     │   └── main.py         # Inicializacao da aplicacao FastAPI
     ├── data/
     │   ├── raw/            # Bases oficiais (Central 156 Recife 2026, Ouvidoria 2024-2025 e relatos)
-    │   └── processed/      # Particoes estratificadas (train.csv, val.csv, test.csv)
+    │   └── processed/      # Particoes agrupadas sem vazamento (train.csv, val.csv, test.csv)
     ├── docs/
     │   └── ANDROID_INTEGRATION.md # Contrato JSON e DTOs Kotlin para integracao mobile
     ├── ml_pipeline/        # Preparacao, benchmark de modelos, avaliacao, explicabilidade e run_all.py
@@ -74,58 +74,46 @@ Microsservico independente em **Python (FastAPI)** responsavel pelo processament
     uvicorn app.main:app --port 8000
 
 - **Documentacao interativa (Swagger UI):** http://localhost:8000/docs
-- **Executar testes automatizados:** pytest -v
-- **Contrato para integracao Mobile (Android/Kotlin):** consulte docs/ANDROID_INTEGRATION.md.
+- **Executar testes automatizados:** `pytest -v`
+- **Contrato para integracao Mobile (Android/Kotlin):** consulte `docs/ANDROID_INTEGRATION.md`.
 
 ---
 
 ## 5. Evidencias Experimentais e Explicabilidade (XAI)
 
-### Consolidacao e Particionamento dos Dados (758 registros unicos)
-- **Fontes Integradas:** Central 156 / Emlurb Recife (477), Ouvidoria Geral do Recife 2024-2025 (201) e relatos curados em linguagem natural (80), apos deduplicacao normalizada (random_state=42).
-- **Prevencao de Vazamento:** Particao estratificada **70% / 15% / 15%** realizada antes de qualquer reamostragem:
-  - **Treino (data/processed/train.csv):** 530 registros brutos -> **976 registros** apos Oversampling estratificado exclusivo no treino (122 amostras por classe).
-  - **Validacao (data/processed/val.csv):** **114 registros** ineditos (selecao de modelo e calibracao estatistica dos limiares 0,40 e 0,20).
-  - **Teste Isolado (data/processed/test.csv):** **114 registros** ineditos (avaliacao final de generalizacao e auditoria de erros).
+### Consolidacao, Origem dos Dados e Particionamento Agrupado (759 registros unicos)
+- **Fontes Integradas (759 registros unicos apos deduplicacao normalizada, `random_state=42`):**
+  - **Central 156 / Emlurb Recife (`560` registros):** Dados publicos oficiais extraidos do Portal de Dados Abertos da Prefeitura do Recife (`recife_156_2026.csv`), amostrados de forma estratificada ate 80 registros unicos por categoria.
+  - **Ouvidoria Geral do Recife 2024–2025 (`29` registros):** Registros administrativos reais extraidos das bases publicas `ouvidoria_recife_2024.csv` e `ouvidoria_recife_2025.csv`.
+  - **Relatos Naturais Curados (`170` registros):** Exemplos textuais **elaborados manualmente pela equipe (curadoria sintetica controlada)** simulando a linguagem coloquial real dos moradores do Recife nos 8 eixos urbanos (incluindo 32 relatos de *Saneamento e esgoto* e 24 de *Buracos*), criados para suprir a ausencia de texto livre nas bases publicas por restricoes da LGPD.
+- **Prevencao Rigorosa de Vazamento (`StratifiedGroupKFold`):** Os registros foram agrupados em **270 grupos estruturais de servico (`service_group`)** antes da divisao para impedir que variacoes do mesmo servico administrativo (ex.: *"Solicitacao de luminarias no bairro X"*) aparecam simultaneamente no treino e na avaliacao:
+  - **Treino (`data/processed/train.csv`):** 579 registros brutos -> **704 registros** apos Oversampling estratificado com reposicao aplicado exclusivamente no treino (88 amostras por classe).
+  - **Validacao (`data/processed/val.csv`):** **90 registros** de servicos estruturalmente ineditos (selecao de modelo, calibracao Platt pos-oversampling e ajuste dos limiares 0,65 e 0,50).
+  - **Teste Isolado (`data/processed/test.csv`):** **90 registros** de servicos estruturalmente ineditos nunca vistos no treinamento ou na calibracao.
 
-### Benchmark Comparativo de Classificadores (Validacao, n = 114)
+### Benchmark Comparativo de Classificadores (Validacao, n = 90)
 
 | Modelo Avaliado | Acuracia | Precisao Macro | Recall Macro | F1-Macro | Latencia Media |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Regressao Logistica (TF-IDF + Calibracao Platt)** | **0,9474** | **0,9494** | **0,9122** | **0,9255** | 0,21 ms/msg |
-| **SVM Linear Calibrado (TF-IDF + LinearSVC)** | 0,9386 | 0,9452 | 0,8917 | 0,9116 | 0,24 ms/msg |
-| **Random Forest (TF-IDF + 50 Arvores)** | 0,8860 | 0,9081 | 0,8988 | 0,9003 | 0,49 ms/msg |
-| **Multinomial Naive Bayes (TF-IDF + NB)** | 0,8947 | 0,8530 | 0,8475 | 0,8470 | 0,02 ms/msg |
+| **SVM Linear Calibrado (TF-IDF + LinearSVC) [Selecionado]** | **0,8889** | **0,8947** | **0,8638** | **0,8725** | 0,0425 ms/msg |
+| **Regressao Logistica (TF-IDF + Calibracao Platt)** | 0,8556 | 0,8686 | 0,8429 | 0,8503 | 0,0385 ms/msg |
+| **Multinomial Naive Bayes (TF-IDF + NB)** | 0,7889 | 0,7886 | 0,7671 | 0,7631 | 0,0508 ms/msg |
+| **Random Forest (TF-IDF + 50 Arvores)** | 0,7111 | 0,7327 | 0,7066 | 0,7132 | 0,0747 ms/msg |
 
-### Metricas por Categoria no Conjunto de Teste Isolado (n = 114)
+### Metricas por Categoria no Conjunto de Teste Isolado (Servicos Ineditos, n = 90)
 
 | Categoria Oficial | Precision | Recall | F1-Score | Suporte |
 | :--- | :---: | :---: | :---: | :---: |
-| **Alagamentos e drenagem** | 0,85 | 1,00 | 0,92 | 11 |
-| **Buracos e danos nas vias** | 0,80 | 0,89 | 0,84 | 9 |
-| **Calcadas e acessibilidade** | 1,00 | 0,88 | 0,93 | 8 |
-| **Coleta de lixo e limpeza urbana** | 1,00 | 0,92 | 0,96 | 26 |
-| **Iluminacao publica** | 0,87 | 1,00 | 0,93 | 13 |
-| **Outros problemas urbanos** | 1,00 | 0,96 | 0,98 | 26 |
-| **Saneamento e esgoto** | 1,00 | 0,67 | 0,80 | 3 |
-| **Arvores e areas publicas** | 1,00 | 1,00 | 1,00 | 18 |
-| **Acuracia Global** | - | - | **0,9474** | **114** |
-| **Media Macro (F1-Macro)** | **0,9391** | **0,9144** | **0,9201** | **114** |
-| **Brier Score Multiclasse (Calibracao)** | - | - | **0,1036** | **114** |
+| **Alagamentos e drenagem** | 0,70 | 0,78 | 0,74 | 9 |
+| **Buracos e danos nas vias** | 0,54 | 1,00 | 0,70 | 13 |
+| **Calcadas e acessibilidade** | 0,75 | 0,75 | 0,75 | 8 |
+| **Coleta de lixo e limpeza urbana** | 0,59 | 0,77 | 0,67 | 13 |
+| **Iluminacao publica** | 1,00 | 0,14 | 0,25 | 14 |
+| **Outros problemas urbanos** | 0,94 | 0,75 | 0,83 | 20 |
+| **Saneamento e esgoto** | 1,00 | 1,00 | 1,00 | 4 |
+| **Arvores e areas publicas** | 1,00 | 1,00 | 1,00 | 9 |
+| **Acuracia Global** | - | - | **0,7333** | **90** |
+| **Media Macro (F1-Macro)** | **0,8147** | **0,7737** | **0,7424** | **90** |
+| **Brier Score Multiclasse (Calibracao)** | - | - | **0,3938** | **90** |
 
-### Parametros Explicativos (Principais Pesos da Regressao Logistica)
-
-- **Alagamentos e drenagem:** drenagem (+3.51), limpeza de (+2.09), desobstrucao (+1.93), sobre drenagem (+1.71), limpeza (+1.67), galeria (+1.65)
-- **Buracos e danos nas vias:** pavimentacao (+3.68), recapeamento (+2.99), sobre pavimentacao (+2.69), buraco (+2.02), terraplanagem de (+1.77), terraplanagem (+1.77)
-- **Calcadas e acessibilidade:** acessibilidade (+3.08), escadaria (+2.64), sobre acessibilidade (+2.17), de escadaria (+1.77), recuperacao (+1.56)
-- **Coleta de lixo e limpeza urbana:** coleta (+2.75), lixo (+2.23), capinacao (+2.03), de lixo (+1.89), limpeza urbana (+1.81), sobre capinacao (+1.81)
-- **Iluminacao publica:** luminaria (+2.24), luminarias (+2.06), circuito (+2.02), poste (+2.02), iluminacao (+1.76), lampada (+1.64)
-- **Outros problemas urbanos:** cttu (+2.42), irregular (+2.03), construcao irregular (+1.69), construcao (+1.69), abandonado (+1.64), cttu sobre (+1.63)
-- **Saneamento e esgoto:** saneamento (+4.34), esgoto (+2.87), de esgoto (+2.04), sobre saneamento (+1.87), de saneamento (+1.76), sanear (+1.76)
-- **Arvores e areas publicas:** praca (+2.49), poda (+2.17), arvores (+2.17), de arvores (+2.17), parques (+2.15), pracas (+2.07)
-
-### Artefatos de Auditoria Gerados Automaticamente
-- models/confusion_matrix.png - Matriz de confusao 8x8 no conjunto de teste isolado.
-- models/comparison_report.json - Comparativo completo de metricas e latencia dos 4 algoritmos.
-- models/model_metadata.json - Metricas finais, Brier Score e limiares calibrados (0,40 e 0,20).
-- models/error_analysis.json - Registro detalhado das 6 amostras mal classificadas no teste para analise qualitativa.
+> **Nota Metodologica sobre a Avaliacao Agrupada:** O isolamento rigoroso por grupo de servico (`StratifiedGroupKFold`) removeu 100% das ocorrencias de termos especificos de servicos isolados no teste (como *"luminarias"* e *"pintura de meio fio"*), reduzindo a acuracia global para 73,33%. Entretanto, a calibracao pos-oversampling garante **100,00% de precisao na faixa de Alta Confianca (>= 0,65, cobrindo 34/90 amostras)**, retendo os casos ineditos ambigu
