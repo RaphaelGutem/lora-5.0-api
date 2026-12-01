@@ -88,3 +88,23 @@ class HealthResponse(BaseModel):
     active_sessions: int
     memory_mb: float
     backend_mode: str
+
+class AndroidMensagem(BaseModel):
+    papel: str
+    texto: str
+
+
+class AndroidAssistenteRequest(BaseModel):
+    mensagens: list[AndroidMensagem]
+
+
+class AndroidRascunhoDemanda(BaseModel):
+    titulo: str
+    descricao: str
+    categoria: str
+    localizacao: str = ""
+
+
+class AndroidAssistenteResponse(BaseModel):
+    mensagem: str
+    rascunho: Optional[AndroidRascunhoDemanda] = None

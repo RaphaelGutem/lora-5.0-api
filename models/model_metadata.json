@@ -1,17 +1,46 @@
 {
-  "test_samples": 114,
-  "accuracy": 0.9474,
-  "precision_macro": 0.9391,
-  "recall_macro": 0.9144,
-  "f1_macro": 0.9201,
-  "brier_score_multiclass": 0.1036,
+  "model_type": "LogisticRegression + Platt Calibration (CalibratedClassifierCV)",
+  "classes": [
+    "Alagamentos e drenagem",
+    "Buracos e danos nas vias",
+    "Calçadas e acessibilidade",
+    "Coleta de lixo e limpeza urbana",
+    "Iluminação pública",
+    "Outros problemas urbanos",
+    "Saneamento e esgoto",
+    "Árvores e áreas públicas"
+  ],
+  "test_samples": 90,
+  "accuracy": 0.7333,
+  "precision_macro": 0.8147,
+  "recall_macro": 0.7737,
+  "f1_macro": 0.7424,
+  "brier_score_multiclass": 0.3938,
   "confidence_thresholds": {
-    "high": 0.4,
-    "intermediate": 0.2
+    "high": 0.65,
+    "intermediate": 0.5
   },
-  "validation_calibration_stats": {
-    "high_band_precision_val": 0.9725,
-    "high_band_coverage_val": 0.9561,
-    "intermediate_band_precision_val": 0.4
+  "calibration_coverage": {
+    "validation": {
+      "high": 0.65,
+      "intermediate": 0.5,
+      "val_high_precision": 0.9342,
+      "val_high_count": 76,
+      "val_inter_count": 6,
+      "val_low_count": 8,
+      "val_total": 90
+    },
+    "test": {
+      "high_count": 34,
+      "high_precision": 1.0,
+      "intermediate_count": 22,
+      "low_count": 34,
+      "total_test_samples": 90
+    }
+  },
+  "robustness_test": {
+    "hits": 29,
+    "total": 30,
+    "accuracy": 0.9667
   }
 }

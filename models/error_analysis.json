@@ -1,44 +1,150 @@
-[
-  {
-    "texto": "a rua ta cheia de buraqueira e quando chove ninguém vê nada",
-    "origem": "coleta_academica_inicial",
-    "categoria_esperada": "Buracos e danos nas vias",
-    "categoria_prevista": "Alagamentos e drenagem",
-    "confianca": 0.4449
-  },
-  {
-    "texto": "tampa do esgoto quebrada e vazando água contaminada sem parar",
-    "origem": "coleta_academica_inicial",
-    "categoria_esperada": "Saneamento e esgoto",
-    "categoria_prevista": "Iluminação pública",
-    "confianca": 0.2941
-  },
-  {
-    "texto": "tem um cachorro morto na beira da avenida precisando de remoção urgente",
-    "origem": "coleta_academica_inicial",
-    "categoria_esperada": "Coleta de lixo e limpeza urbana",
-    "categoria_prevista": "Buracos e danos nas vias",
-    "confianca": 0.2801
-  },
-  {
-    "texto": "sinalização horizontal da faixa de pedestres totalmente apagada na frente da escola",
-    "origem": "coleta_academica_inicial",
-    "categoria_esperada": "Outros problemas urbanos",
-    "categoria_prevista": "Iluminação pública",
-    "confianca": 0.4723
-  },
-  {
-    "texto": "calçada obstruída e com buraco fundo onde uma senhora tropeçou ontem",
-    "origem": "coleta_academica_inicial",
-    "categoria_esperada": "Calçadas e acessibilidade",
-    "categoria_prevista": "Buracos e danos nas vias",
-    "confianca": 0.5678
-  },
-  {
-    "texto": "Solicitação de remocao de entulhos no bairro Vasco Da Gama",
-    "origem": "dados_recife_156",
-    "categoria_esperada": "Coleta de lixo e limpeza urbana",
-    "categoria_prevista": "Alagamentos e drenagem",
-    "confianca": 0.702
-  }
-]
+{
+  "total_test": 90,
+  "total_errors": 24,
+  "errors": [
+    {
+      "texto": "Solicitação de pintura de meio fio no bairro Cajueiro",
+      "esperado": "Coleta de lixo e limpeza urbana",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.5905
+    },
+    {
+      "texto": "Solicitação de pintura de meio fio no bairro Iputinga",
+      "esperado": "Coleta de lixo e limpeza urbana",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.5733
+    },
+    {
+      "texto": "Solicitação de pintura de meio fio no bairro Cohab   Ibura De Cima",
+      "esperado": "Coleta de lixo e limpeza urbana",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.2175
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Poco",
+      "esperado": "Iluminação pública",
+      "previsto": "Coleta de lixo e limpeza urbana",
+      "confianca": 0.2506
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Sitio Dos Pintos   Sao Bras",
+      "esperado": "Iluminação pública",
+      "previsto": "Calçadas e acessibilidade",
+      "confianca": 0.4648
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Ilha Do Leite",
+      "esperado": "Iluminação pública",
+      "previsto": "Calçadas e acessibilidade",
+      "confianca": 0.2756
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Vasco Da Gama",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.4115
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Nova Descoberta",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.3162
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Boa Viagem",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.2535
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Ilha Joana Bezerra",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.3433
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Coqueiral",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.2785
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Curado",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.2456
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Ponto De Parada",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.2792
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Madalena",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.3079
+    },
+    {
+      "texto": "Solicitação de luminarias no bairro Corrego Do Jenipapo",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.3143
+    },
+    {
+      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Cohab   Ibura De Cima",
+      "esperado": "Outros problemas urbanos",
+      "previsto": "Coleta de lixo e limpeza urbana",
+      "confianca": 0.4439
+    },
+    {
+      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Jardim Sao Paulo",
+      "esperado": "Outros problemas urbanos",
+      "previsto": "Coleta de lixo e limpeza urbana",
+      "confianca": 0.4706
+    },
+    {
+      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Engenho Do Meio",
+      "esperado": "Outros problemas urbanos",
+      "previsto": "Coleta de lixo e limpeza urbana",
+      "confianca": 0.5594
+    },
+    {
+      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Coelhos",
+      "esperado": "Outros problemas urbanos",
+      "previsto": "Coleta de lixo e limpeza urbana",
+      "confianca": 0.4679
+    },
+    {
+      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Brejo Da Guabiraba",
+      "esperado": "Outros problemas urbanos",
+      "previsto": "Coleta de lixo e limpeza urbana",
+      "confianca": 0.4489
+    },
+    {
+      "texto": "Faixa de Pedestre",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Outros problemas urbanos",
+      "confianca": 0.5361
+    },
+    {
+      "texto": "bueiro entupido de lixo e folha quando chove alaga a rua inteira",
+      "esperado": "Alagamentos e drenagem",
+      "previsto": "Coleta de lixo e limpeza urbana",
+      "confianca": 0.5726
+    },
+    {
+      "texto": "alagamento constante na baixada da rua deixando os moradores ilhados",
+      "esperado": "Alagamentos e drenagem",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.2433
+    },
+    {
+      "texto": "passeio estreito e todo irregular impedindo passagem de carrinho de bebê",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.5073
+    }
+  ]
+}

@@ -1,9 +1,14 @@
-﻿import os
+﻿import hashlib
+import os
 import psutil
 from fastapi import APIRouter, Depends, HTTPException, Request, status
 from app.api.schemas import (
+    AndroidAssistenteRequest,
+    AndroidAssistenteResponse,
+    AndroidRascunhoDemanda,
     ChatRequest,
     ChatResponse,
+    ComplaintCategory,
     EndSessionRequest,
     HealthResponse,
 )
@@ -14,6 +19,17 @@ from app.session.manager import InMemorySessionManager
 
 router = APIRouter()
 logger = get_logger("lora.api")
+
+MAPA_CATEGORIA_ANDROID = {
+    ComplaintCategory.BURACOS_VIAS: "INFRAESTRUTURA",
+    ComplaintCategory.CALCADAS_ACESSIBILIDADE: "INFRAESTRUTURA",
+    ComplaintCategory.ILUMINACAO_PUBLICA: "ILUMINACAO_PUBLICA",
+    ComplaintCategory.COLETA_LIXO: "MEIO_AMBIENTE",
+    ComplaintCategory.ARVORES_AREAS_PUBLICAS: "MEIO_AMBIENTE",
+    ComplaintCategory.SANEAMENTO_ESGOTO: "SANEAMENTO",
+    ComplaintCategory.ALAGAMENTOS_DRENAGEM: "SANEAMENTO",
+    ComplaintCategory.OUTROS: "OUTROS",
+}
 
 
 def get_session_manager(request: Request) -> InMemorySessionManager:
@@ -69,6 +85,74 @@ async def chat_endpoint(
         },
     )
     return response
+
+
+@router.post("/assistente", response_model=AndroidAssistenteResponse, tags=["Atendimento Android"])
+async def assistente_android_endpoint(
+    payload: AndroidAssistenteRequest,
+    session_manager: InMemorySessionManager = Depends(get_session_manager),
+    orchestrator: ConversationOrchestrator = Depends(get_orchestrator),
+) -> AndroidAssistenteResponse:
+    mensagens_usuario = [
+        m.texto.strip()
+        for m in payload.mensagens
+        if m.papel.upper() == "USUARIO" and m.texto.strip()
+    ]
+    if not mensagens_usuario:
+        return AndroidAssistenteResponse(
+            mensagem="Olá! Sou a Lora. Me conte qual problema urbano você encontrou e onde ele está acontecendo."
+        )
+
+    chave_sessao = hashlib.sha256(mensagens_usuario[0].encode("utf-8")).hexdigest()[:24]
+    session_id = f"android-{chave_sessao}"
+    user_id = "android-cidadao"
+
+    session = await session_manager.get_or_create(
+        session_id=session_id,
+        authenticated_user_id=user_id,
+    )
+
+    ultima_mensagem = mensagens_usuario[-1]
+    chat_req = ChatRequest(
+        session_id=session_id,
+        authenticated_user_id=user_id,
+        message=ultima_mensagem,
+    )
+
+    session.add_turn("user", ultima_mensagem)
+    response = await orchestrator.process_turn(session, chat_req)
+    session.add_turn("assistant", response.reply)
+
+    rascunho_android = None
+    if response.draft.category is not None:
+        categoria_android = MAPA_CATEGORIA_ANDROID.get(response.draft.category, "OUTROS")
+        descricao = response.draft.description or " ".join(mensagens_usuario)
+        localizacao = response.draft.problem_location_text or ""
+        if response.draft.reference_point:
+            localizacao = f"{localizacao} (Ref.: {response.draft.reference_point})".strip()
+
+        rascunho_android = AndroidRascunhoDemanda(
+            titulo=f"{response.draft.category.value}"[:60],
+            descricao=descricao,
+            categoria=categoria_android,
+            localizacao=localizacao,
+        )
+
+    logger.info(
+        "Turno Android processado pela Lora 5.0",
+        extra={
+            "extra_data": {
+                "stage": response.stage.value,
+                "category": response.draft.category.value if response.draft.category else None,
+                "confidence": response.draft.category_confidence,
+            }
+        },
+    )
+
+    return AndroidAssistenteResponse(
+        mensagem=response.reply,
+        rascunho=rascunho_android,
+    )
 
 
 @router.post("/session/end", tags=["Atendimento"])
