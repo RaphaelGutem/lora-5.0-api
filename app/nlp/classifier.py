@@ -4,6 +4,7 @@ from typing import Tuple
 import joblib
 import numpy as np
 from app.api.schemas import ComplaintCategory, ConfidenceLevel
+from app.nlp.extractor import normalize_text
 
 
 class UrbanComplaintClassifier:
@@ -21,7 +22,8 @@ class UrbanComplaintClassifier:
         self.intermediate_threshold: float = float(thresholds.get("intermediate", 0.37))
 
     def predict(self, text: str) -> Tuple[ComplaintCategory, float, ConfidenceLevel]:
-        probs = self.model.predict_proba([text])[0]
+        cleaned_text = normalize_text(text) or text
+        probs = self.model.predict_proba([cleaned_text])[0]
         classes = self.model.classes_
         best_idx = int(np.argmax(probs))
 

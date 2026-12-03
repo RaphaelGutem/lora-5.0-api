@@ -1,150 +1,258 @@
 {
-  "total_test": 90,
-  "total_errors": 24,
+  "total_test": 129,
+  "total_errors": 42,
   "errors": [
     {
-      "texto": "Solicitação de pintura de meio fio no bairro Cajueiro",
-      "esperado": "Coleta de lixo e limpeza urbana",
-      "previsto": "Alagamentos e drenagem",
-      "confianca": 0.5905
+      "texto": "Solicitação de projeto de pavimentacao e drenagem no bairro Sitio Dos Pintos   Sao Bras",
+      "esperado": "Alagamentos e drenagem",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.558
     },
     {
-      "texto": "Solicitação de pintura de meio fio no bairro Iputinga",
-      "esperado": "Coleta de lixo e limpeza urbana",
-      "previsto": "Alagamentos e drenagem",
-      "confianca": 0.5733
-    },
-    {
-      "texto": "Solicitação de pintura de meio fio no bairro Cohab   Ibura De Cima",
-      "esperado": "Coleta de lixo e limpeza urbana",
-      "previsto": "Alagamentos e drenagem",
-      "confianca": 0.2175
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Poco",
-      "esperado": "Iluminação pública",
-      "previsto": "Coleta de lixo e limpeza urbana",
-      "confianca": 0.2506
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Sitio Dos Pintos   Sao Bras",
-      "esperado": "Iluminação pública",
+      "texto": "Solicitação de manutencao recuperacao de pontes e viadutos da cidade do recife no bairro Imbiribeira",
+      "esperado": "Buracos e danos nas vias",
       "previsto": "Calçadas e acessibilidade",
-      "confianca": 0.4648
+      "confianca": 0.475
     },
     {
-      "texto": "Solicitação de luminarias no bairro Ilha Do Leite",
-      "esperado": "Iluminação pública",
-      "previsto": "Calçadas e acessibilidade",
-      "confianca": 0.2756
+      "texto": "Solicitação de retirada de materiais - servicos no bairro Varzea",
+      "esperado": "Buracos e danos nas vias",
+      "previsto": "Iluminação pública",
+      "confianca": 0.2728
     },
     {
-      "texto": "Solicitação de luminarias no bairro Vasco Da Gama",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.4115
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Nova Descoberta",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.3162
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Boa Viagem",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.2535
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Ilha Joana Bezerra",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.3433
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Coqueiral",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.2785
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Curado",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.2456
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Ponto De Parada",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.2792
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Madalena",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.3079
-    },
-    {
-      "texto": "Solicitação de luminarias no bairro Corrego Do Jenipapo",
-      "esperado": "Iluminação pública",
-      "previsto": "Buracos e danos nas vias",
-      "confianca": 0.3143
-    },
-    {
-      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Cohab   Ibura De Cima",
-      "esperado": "Outros problemas urbanos",
-      "previsto": "Coleta de lixo e limpeza urbana",
-      "confianca": 0.4439
-    },
-    {
-      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Jardim Sao Paulo",
-      "esperado": "Outros problemas urbanos",
-      "previsto": "Coleta de lixo e limpeza urbana",
-      "confianca": 0.4706
-    },
-    {
-      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Engenho Do Meio",
-      "esperado": "Outros problemas urbanos",
-      "previsto": "Coleta de lixo e limpeza urbana",
-      "confianca": 0.5594
-    },
-    {
-      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Coelhos",
-      "esperado": "Outros problemas urbanos",
-      "previsto": "Coleta de lixo e limpeza urbana",
-      "confianca": 0.4679
-    },
-    {
-      "texto": "Solicitação de denuncia para remocao de veiculo abandonado no bairro Brejo Da Guabiraba",
-      "esperado": "Outros problemas urbanos",
-      "previsto": "Coleta de lixo e limpeza urbana",
-      "confianca": 0.4489
-    },
-    {
-      "texto": "Faixa de Pedestre",
+      "texto": "Solicitação de limpeza de escadarias no bairro Morro Da Conceicao",
       "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.621
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Varzea",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.7904
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Barro",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8265
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Arruda",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8237
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Brejo Da Guabiraba",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8703
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Nova Descoberta",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8551
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Alto Jose Bonifacio",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.6186
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Alto Santa Terezinha",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8325
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Fundao",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.7606
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Linha Do Tiro",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8389
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Alto Jose Do Pinho",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8212
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Beberibe",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.7815
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Campo Grande",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.7102
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Passarinho",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8292
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Dois Irmaos",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.7836
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Sitio Dos Pintos   Sao Bras",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.4873
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Ibura",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8205
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Macaxeira",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8052
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Cajueiro",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8163
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Coqueiral",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8149
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Casa Amarela",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8297
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Vasco Da Gama",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.8116
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Corrego Do Jenipapo",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.7602
+    },
+    {
+      "texto": "Solicitação de limpeza de escadarias no bairro Cohab   Ibura De Cima",
+      "esperado": "Calçadas e acessibilidade",
+      "previsto": "Alagamentos e drenagem",
+      "confianca": 0.814
+    },
+    {
+      "texto": "Solicitação de manutencao em lampada apagada no bairro Gracas",
+      "esperado": "Iluminação pública",
       "previsto": "Outros problemas urbanos",
-      "confianca": 0.5361
+      "confianca": 0.7563
     },
     {
-      "texto": "bueiro entupido de lixo e folha quando chove alaga a rua inteira",
-      "esperado": "Alagamentos e drenagem",
-      "previsto": "Coleta de lixo e limpeza urbana",
-      "confianca": 0.5726
+      "texto": "Solicitação de manutencao em lampada apagada no bairro Ilha Do Retiro",
+      "esperado": "Iluminação pública",
+      "previsto": "Outros problemas urbanos",
+      "confianca": 0.674
     },
     {
-      "texto": "alagamento constante na baixada da rua deixando os moradores ilhados",
+      "texto": "Solicitação de manutencao em lampada apagada no bairro Santana",
+      "esperado": "Iluminação pública",
+      "previsto": "Outros problemas urbanos",
+      "confianca": 0.7707
+    },
+    {
+      "texto": "Solicitação de manutencao em lampada apagada no bairro Morro Da Conceicao",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.4917
+    },
+    {
+      "texto": "Solicitação de manutencao em lampada apagada no bairro Boa Viagem",
+      "esperado": "Iluminação pública",
+      "previsto": "Outros problemas urbanos",
+      "confianca": 0.7421
+    },
+    {
+      "texto": "Solicitação de manutencao em lampada apagada no bairro Brejo De Beberibe",
+      "esperado": "Iluminação pública",
+      "previsto": "Outros problemas urbanos",
+      "confianca": 0.6775
+    },
+    {
+      "texto": "Solicitação de manutencao em lampada apagada no bairro Alto Do Mandu   Sitio Grande",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.4415
+    },
+    {
+      "texto": "Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Sitio Dos Pintos   Sao Bras",
+      "esperado": "Outros problemas urbanos",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.5787
+    },
+    {
+      "texto": "Informação sobre capinação (EMLURB)",
+      "esperado": "Coleta de lixo e limpeza urbana",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.7054
+    },
+    {
+      "texto": "trecho muito escuro e perigoso porque três postes estão apagados",
+      "esperado": "Iluminação pública",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.6389
+    },
+    {
+      "texto": "a varrição da rua não tá passando e as lixeiras públicas tão transbordando",
+      "esperado": "Coleta de lixo e limpeza urbana",
+      "previsto": "Buracos e danos nas vias",
+      "confianca": 0.75
+    },
+    {
+      "texto": "toda vez que dá uma chuva forte a avenida fica intransitável de tão alagada",
       "esperado": "Alagamentos e drenagem",
       "previsto": "Buracos e danos nas vias",
-      "confianca": 0.2433
+      "confianca": 0.8233
     },
     {
-      "texto": "passeio estreito e todo irregular impedindo passagem de carrinho de bebê",
-      "esperado": "Calçadas e acessibilidade",
+      "texto": "agua empossada na rua inteira toda vez que da uma chuvinha",
+      "esperado": "Alagamentos e drenagem",
       "previsto": "Buracos e danos nas vias",
-      "confianca": 0.5073
+      "confianca": 0.6389
+    },
+    {
+      "texto": "tres postes apagados seguidos na praca trazendo inseguranca",
+      "esperado": "Iluminação pública",
+      "previsto": "Árvores e áreas públicas",
+      "confianca": 0.8391
+    },
+    {
+      "texto": "galhos de arvore encostando na rede eletrica na rua",
+      "esperado": "Árvores e áreas públicas",
+      "previsto": "Saneamento e esgoto",
+      "confianca": 0.5375
     }
   ]
 }

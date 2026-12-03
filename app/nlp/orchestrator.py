@@ -12,9 +12,13 @@ from app.nlp.extractor import (
     enrich_draft_from_message,
     extract_category_from_text,
     extract_protocol_code,
+    is_abusive_or_nonsense,
     is_affirmative,
     is_negative,
     is_tracking_intent,
+    is_valid_location_input,
+    is_valid_reference_input,
+    is_valid_time_input,
 )
 from app.nlp.rules import calculate_priority, get_next_missing_field_question
 from app.session.state import SessionState
@@ -41,16 +45,31 @@ class ConversationOrchestrator:
         if session.stage == ConversationStage.GREETING:
             session.stage = ConversationStage.CLASSIFYING
             reply = (
-                "Olá! Eu sou a Lora, assistente virtual baseada em inteligência artificial "
-                "para registro e acompanhamento de denúncias urbanas. "
-                "As classificações e prioridades sugeridas aqui são automatizadas para agilizar "
-                "o atendimento. Descreva o problema urbano que você deseja relatar ou informe um "
-                "protocolo para acompanhar."
+                "Olá! Eu sou a Lora, sua assistente para registrar problemas na cidade. "
+                "Me conta o que está acontecendo na sua rua ou bairro (ou informe um protocolo para acompanhar)."
             )
             return await self._build_response(session, reply)
 
         if session.stage == ConversationStage.CLASSIFYING:
+            if is_abusive_or_nonsense(msg):
+                session.clarification_attempts += 1
+                if session.clarification_attempts >= 2:
+                    session.stage = ConversationStage.CLOSED
+                    return await self._build_response(
+                        session,
+                        "Não consegui registrar uma solicitação válida. Quando precisar relatar um problema real na cidade, é só chamar!",
+                    )
+                return await self._build_response(
+                    session,
+                    "Não entendi o problema. Por favor, descreva com seriedade o que está acontecendo na rua ou no bairro (ex.: buraco no asfalto, poste apagado, lixo acumulado).",
+                )
+
             category, confidence, level = self.classifier.predict(msg)
+            keyword_cat = extract_category_from_text(msg)
+            if level == ConfidenceLevel.BAIXA and keyword_cat is not None:
+                category = keyword_cat
+                level = ConfidenceLevel.INTERMEDIARIA
+
             session.draft.category = category
             session.draft.category_confidence = confidence
             session.draft.confidence_level = level
@@ -62,22 +81,15 @@ class ConversationOrchestrator:
                 if not get_next_missing_field_question(session.draft):
                     return await self._prepare_confirmation_summary(
                         session,
-                        prefix=(
-                            f"Entendi! Classifiquei seu relato em **{category.value}** "
-                            f"(prioridade sugerida: **{session.draft.suggested_priority.value}**).\n"
-                        ),
+                        prefix="Perfeito, já entendi o problema.\n",
                     )
                 session.stage = ConversationStage.COLLECTING_DETAILS
-                reply = (
-                    f"Entendi! Classifiquei seu relato em **{category.value}** "
-                    f"(prioridade sugerida: **{session.draft.suggested_priority.value}**). "
-                    f"{self._next_step_prompt(session, payload)}"
-                )
+                reply = f"Entendi! Vou te ajudar a registrar isso. {self._next_step_prompt(session, payload)}"
             elif level == ConfidenceLevel.INTERMEDIARIA:
                 session.stage = ConversationStage.CONFIRMING_CATEGORY
                 reply = (
-                    f"Pelo seu relato, o problema parece estar relacionado a **{category.value}**. "
-                    "Você confirma essa categoria? (Responda *sim* ou informe a categoria correta)."
+                    f"Pelo que você descreveu, o problema é sobre **{category.value.lower()}**, certo? "
+                    "(Responda *sim* ou me explique melhor o que está acontecendo)."
                 )
             else:
                 session.clarification_attempts += 1
@@ -85,30 +97,23 @@ class ConversationOrchestrator:
                     session.stage = ConversationStage.HUMAN_ESCALATION
                     session.draft.requires_human_review = True
                     reply = (
-                        "Ainda não consegui identificar com segurança o tipo de problema urbano. "
-                        "Vou encaminhar seu atendimento para triagem humana especializada para garantir "
-                        "que sua demanda seja tratada corretamente."
+                        "Ainda não consegui entender exatamente qual é o problema. "
+                        "Vou encaminhar seu relato para nossa equipe analisar com cuidado."
                     )
                 else:
                     reply = (
-                        "Não consegui identificar claramente qual é o problema urbano. "
-                        "Você poderia descrever com mais detalhes o que está acontecendo "
-                        "(por exemplo: buraco na rua, poste apagado, lixo acumulado, esgoto, alagamento, calçada ou árvore)?"
+                        "Não consegui entender direito qual é o problema. "
+                        "Pode me explicar com mais detalhes o que está acontecendo "
+                        "(por exemplo: buraco na rua, poste apagado, lixo acumulado, esgoto ou calçada quebrada)?"
                     )
             return await self._build_response(session, reply)
 
         if session.stage == ConversationStage.CONFIRMING_CATEGORY:
             if is_affirmative(msg):
                 if not get_next_missing_field_question(session.draft):
-                    return await self._prepare_confirmation_summary(
-                        session,
-                        prefix=f"Perfeito, categoria **{session.draft.category.value}** confirmada.\n",
-                    )
+                    return await self._prepare_confirmation_summary(session)
                 session.stage = ConversationStage.COLLECTING_DETAILS
-                reply = (
-                    f"Perfeito, categoria **{session.draft.category.value}** confirmada. "
-                    f"{self._next_step_prompt(session, payload)}"
-                )
+                reply = f"Combinado! {self._next_step_prompt(session, payload)}"
             else:
                 manual_cat = extract_category_from_text(msg)
                 if manual_cat:
@@ -117,29 +122,21 @@ class ConversationOrchestrator:
                         manual_cat, session.draft.description or msg
                     )
                     if not get_next_missing_field_question(session.draft):
-                        return await self._prepare_confirmation_summary(
-                            session,
-                            prefix=f"Categoria ajustada para **{manual_cat.value}**.\n",
-                        )
+                        return await self._prepare_confirmation_summary(session)
                     session.stage = ConversationStage.COLLECTING_DETAILS
-                    reply = (
-                        f"Categoria ajustada para **{manual_cat.value}**. "
-                        f"{self._next_step_prompt(session, payload)}"
-                    )
+                    reply = f"Certo, entendi! {self._next_step_prompt(session, payload)}"
                 else:
                     session.clarification_attempts += 1
                     if session.clarification_attempts >= 2:
                         session.stage = ConversationStage.HUMAN_ESCALATION
                         session.draft.requires_human_review = True
                         reply = (
-                            "Como não foi possível definir a categoria automaticamente, "
-                            "encaminhei seu relato para análise de um atendente humano."
+                            "Vou encaminhar seu relato para um atendente verificar manualmente, tudo bem?"
                         )
                     else:
                         reply = (
-                            "Certo! Qual destas categorias melhor representa o problema: "
-                            "Buracos nas vias, Iluminação pública, Coleta de lixo, Saneamento/esgoto, "
-                            "Alagamentos/drenagem, Calçadas/acessibilidade, Árvores/praças ou Outros?"
+                            "Certo! Me diz com suas palavras qual é o problema: "
+                            "buraco na rua, iluminação, lixo, esgoto, alagamento, calçada ou árvore?"
                         )
             return await self._build_response(session, reply)
 
@@ -162,10 +159,33 @@ class ConversationOrchestrator:
                 enrich_draft_from_message(session.draft, msg)
 
                 if not prev_loc and not session.draft.problem_location_text and not session.draft.location_confirmed:
+                    if not is_valid_location_input(msg):
+                        session.clarification_attempts += 1
+                        if session.clarification_attempts >= 3:
+                            session.stage = ConversationStage.CLOSED
+                            return await self._build_response(
+                                session,
+                                "Encerrei este atendimento porque não recebi um endereço válido. Quando quiser registrar de verdade, é só abrir uma nova conversa!",
+                            )
+                        return await self._build_response(
+                            session,
+                            "Não consegui identificar um endereço válido aí. Me informe o nome da rua, avenida ou bairro onde o problema está (ex.: *Rua da Matriz, Centro*).",
+                        )
                     session.draft.problem_location_text = msg
+                    session.clarification_attempts = 0
                 elif prev_loc and not prev_ref and not session.draft.reference_point:
+                    if not is_valid_reference_input(msg):
+                        return await self._build_response(
+                            session,
+                            "Preciso de um ponto de referência real perto do local (como um número de casa, praça, escola ou padaria).",
+                        )
                     session.draft.reference_point = msg
                 elif prev_loc and prev_ref and not prev_time and not session.draft.occurrence_time:
+                    if not is_valid_time_input(msg):
+                        return await self._build_response(
+                            session,
+                            "Não entendi o tempo. Faz quanto tempo mais ou menos que isso está acontecendo (ex.: *há 3 dias*, *desde ontem*, *2 semanas*)?",
+                        )
                     session.draft.occurrence_time = msg
 
             next_q = get_next_missing_field_question(session.draft)
@@ -183,24 +203,23 @@ class ConversationOrchestrator:
                 protocol_number = created.get("protocol_number")
                 session.stage = ConversationStage.CLOSED
                 reply = (
-                    f"✅ Denúncia registrada com sucesso! Seu número de protocolo é **{protocol_number}**.\n"
-                    "Você pode consultar o andamento a qualquer momento informando esse protocolo."
+                    f"Pronto! Sua solicitação foi registrada com sucesso (protocolo **{protocol_number}**). "
+                    "Você pode acompanhar o andamento a qualquer momento por aqui."
                 )
             elif is_negative(msg):
                 session.stage = ConversationStage.CLOSED
-                reply = "Registro cancelado conforme solicitado. Se precisar relatar outro problema, estou à disposição."
+                reply = "Tudo bem, cancelei o registro. Se precisar relatar outro problema, estou por aqui."
             else:
-                reply = "Por favor, responda **sim** para confirmar o envio da denúncia ou **não** para cancelar."
+                reply = "Posso confirmar e enviar esse registro? Responda **sim** para enviar ou **não** para cancelar."
             return await self._build_response(session, reply, protocol_number=protocol_number)
 
         if session.stage == ConversationStage.HUMAN_ESCALATION:
             reply = (
-                "Seu atendimento já está marcado para revisão humana. "
-                "Um analista verificará sua mensagem em breve."
+                "Seu relato já foi encaminhado para nossa equipe analisar e dar andamento."
             )
             return await self._build_response(session, reply)
 
-        reply = "Este atendimento já foi encerrado. Inicie uma nova sessão ou informe um protocolo para consulta."
+        reply = "Este atendimento já foi encerrado. Inicie uma nova conversa para relatar outro problema."
         return await self._build_response(session, reply)
 
     async def _prepare_confirmation_summary(
@@ -214,22 +233,20 @@ class ConversationOrchestrator:
         if duplicates:
             first_dup = duplicates[0]
             dup_notice = (
-                f"\n⚠️ **Aviso:** Já existe uma ocorrência semelhante registrada neste local "
-                f"(Protocolo **{first_dup['protocol_number']}** - Status: *{first_dup['status']}*). "
-                "Mesmo assim, deseja confirmar o envio de um novo registro?\n"
+                f"\n⚠️ Já existe um registro parecido nesse local "
+                f"(Protocolo **{first_dup['protocol_number']}**). "
+                "Deseja enviar mesmo assim?\n"
             )
 
         session.stage = ConversationStage.CONFIRMING_REPORT
         reply = (
             f"{prefix}{dup_notice}"
-            "Confira o resumo da sua denúncia antes do envio:\n"
-            f"• **Categoria:** {session.draft.category.value}\n"
-            f"• **Prioridade sugerida (IA):** {session.draft.suggested_priority.value}\n"
-            f"• **Local:** {session.draft.problem_location_text}\n"
+            "Anotei tudo aqui! Confere se está certinho:\n"
+            f"• **O que aconteceu:** {session.draft.description}\n"
+            f"• **Onde fica:** {session.draft.problem_location_text}\n"
             f"• **Referência:** {session.draft.reference_point}\n"
-            f"• **Tempo de ocorrência:** {session.draft.occurrence_time}\n"
-            f"• **Descrição:** {session.draft.description}\n\n"
-            "Posso confirmar e registrar esta denúncia agora? (Responda *sim* ou *não*)."
+            f"• **Desde quando:** {session.draft.occurrence_time}\n\n"
+            "Posso confirmar e enviar? (Responda *sim* ou *não*)."
         )
         return await self._build_response(session, reply)
 
@@ -237,9 +254,8 @@ class ConversationOrchestrator:
         if not session.draft.problem_location_text and not session.draft.location_confirmed:
             if payload.user_gps is not None:
                 return (
-                    "Detectei a localização aproximada do seu aparelho. "
-                    "Você confirma que o problema está no local onde você se encontra agora, "
-                    "ou prefere digitar o endereço (rua e bairro)?"
+                    "Vi a localização aproximada do seu celular. "
+                    "O problema fica aí onde você está agora ou prefere digitar o nome da rua e bairro?"
                 )
         q = get_next_missing_field_question(session.draft)
         return q or ""
@@ -250,7 +266,7 @@ class ConversationOrchestrator:
         code = extract_protocol_code(msg)
 
         if not complaints:
-            reply = "Não encontrei denúncias registradas para o seu usuário até o momento."
+            reply = "Você ainda não tem nenhuma solicitação registrada por aqui."
             return await self._build_response(session, reply)
 
         if code:
@@ -259,19 +275,18 @@ class ConversationOrchestrator:
                 rec = matched[0]
                 reply = (
                     f"📋 **Protocolo {rec['protocol_number']}**\n"
-                    f"• **Categoria:** {rec['category']}\n"
                     f"• **Local:** {rec['problem_location_text']}\n"
-                    f"• **Status atual:** {rec['status']}"
+                    f"• **Situação:** {rec['status']}"
                 )
             else:
-                reply = f"Não localizei o protocolo **{code}** vinculado à sua conta."
+                reply = f"Não encontrei o protocolo **{code}** na sua conta."
             return await self._build_response(session, reply, protocol_number=code)
 
         lines = [
-            f"• **{c['protocol_number']}** — {c['category']} (*{c['status']}*)"
+            f"• **{c['protocol_number']}** — {c['problem_location_text']} (*{c['status']}*)"
             for c in complaints
         ]
-        reply = "Aqui estão suas denúncias registradas:\n" + "\n".join(lines)
+        reply = "Aqui estão suas solicitações registradas:\n" + "\n".join(lines)
         return await self._build_response(session, reply)
 
     async def _build_response(

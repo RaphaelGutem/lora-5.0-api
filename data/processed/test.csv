@@ -1,91 +1,130 @@
 texto,categoria,origem,service_group
-Solicitação de limpeza de canaleta no bairro Jardim Sao Paulo,Alagamentos e drenagem,dados_recife_156,156::solicitacao de limpeza de canaleta
-Solicitação de limpeza de canaleta no bairro Passarinho,Alagamentos e drenagem,dados_recife_156,156::solicitacao de limpeza de canaleta
-Solicitação de limpeza de canaleta no bairro Derby,Alagamentos e drenagem,dados_recife_156,156::solicitacao de limpeza de canaleta
-Solicitação de limpeza de canaleta no bairro Estancia,Alagamentos e drenagem,dados_recife_156,156::solicitacao de limpeza de canaleta
-Solicitação de limpeza de canaleta no bairro Madalena,Alagamentos e drenagem,dados_recife_156,156::solicitacao de limpeza de canaleta
-Solicitação de limpeza de canaleta no bairro San Martin,Alagamentos e drenagem,dados_recife_156,156::solicitacao de limpeza de canaleta
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Torroes,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Porto Da Madeira,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Boa Viagem,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Sao Jose,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Recife,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Iputinga,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Santo Amaro,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Hipodromo,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de regularizacao de varricao de via ou esvaziar papeleira no bairro Aflitos,Buracos e danos nas vias,dados_recife_156,156::solicitacao de regularizacao de varricao de via ou esvaziar papeleira
-Solicitação de reg. coleta seletiva no bairro Madalena,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de reg. coleta seletiva
-Solicitação de reg. coleta seletiva no bairro Boa Viagem,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de reg. coleta seletiva
-Solicitação de pintura de meio fio no bairro Cajueiro,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de pintura de meio fio
-Solicitação de pintura de meio fio no bairro Iputinga,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de pintura de meio fio
-Solicitação de reg. coleta seletiva no bairro Poco,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de reg. coleta seletiva
-Solicitação de reg. coleta seletiva no bairro Areias,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de reg. coleta seletiva
-Solicitação de dano causado limpeza urbana no bairro Ilha Joana Bezerra,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de dano causado limpeza urbana
-Solicitação de pintura de meio fio no bairro Cohab   Ibura De Cima,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de pintura de meio fio
-Solicitação de luminarias no bairro Poco,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Sitio Dos Pintos   Sao Bras,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Ilha Do Leite,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Vasco Da Gama,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Nova Descoberta,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Boa Viagem,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Ilha Joana Bezerra,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Hipodromo,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Coqueiral,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Curado,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Ponto De Parada,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Alto Jose Do Pinho,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Madalena,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de luminarias no bairro Corrego Do Jenipapo,Iluminação pública,dados_recife_156,156::solicitacao de luminarias
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Cohab   Ibura De Cima,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Barro,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Santo Amaro,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro San Martin,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Jardim Sao Paulo,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Encruzilhada,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Zumbi,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Boa Vista,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Sancho,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Engenho Do Meio,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Tejipio,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Cajueiro,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Boa Viagem,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Santana,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Agua Fria,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Coelhos,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Macaxeira,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Alto Jose Do Pinho,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Brejo Da Guabiraba,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de denuncia para remocao de veiculo abandonado no bairro Toto,Outros problemas urbanos,dados_recife_156,156::solicitacao de denuncia para remocao de veiculo abandonado
-Solicitação de recup. de brinquedos em pracas no bairro Cabanga,Árvores e áreas públicas,dados_recife_156,156::solicitacao de recup. de brinquedos em pracas
-Solicitação de recup.da vegetacao de pracas no bairro Areias,Árvores e áreas públicas,dados_recife_156,156::solicitacao de recup.da vegetacao de pracas
-Solicitação de recup. de brinquedos em pracas no bairro Ipsep,Árvores e áreas públicas,dados_recife_156,156::solicitacao de recup. de brinquedos em pracas
-Solicitação de recup. de brinquedos em pracas no bairro Campo Grande,Árvores e áreas públicas,dados_recife_156,156::solicitacao de recup. de brinquedos em pracas
-Solicitação de recup. de brinquedos em pracas no bairro Boa Viagem,Árvores e áreas públicas,dados_recife_156,156::solicitacao de recup. de brinquedos em pracas
-Solicitação de recup. de brinquedos em pracas no bairro Cohab   Ibura De Cima,Árvores e áreas públicas,dados_recife_156,156::solicitacao de recup. de brinquedos em pracas
-Terraplanagem,Buracos e danos nas vias,ouvidoria_recife_2024_2025,ouv::terraplanagem
-Faixa de Pedestre,Calçadas e acessibilidade,ouvidoria_recife_2024_2025,ouv::faixa de pedestre
-Descarte Irregular de Lixo,Coleta de lixo e limpeza urbana,ouvidoria_recife_2024_2025,ouv::descarte irregular de lixo
-Coleta Seletiva,Coleta de lixo e limpeza urbana,ouvidoria_recife_2024_2025,ouv::coleta seletiva
-Autorização para Poda,Árvores e áreas públicas,ouvidoria_recife_2024_2025,ouv::autorizacao para poda
-tem um buraco gigante no meio da rua que quase quebrou a roda do meu carro,Buracos e danos nas vias,relatos_naturais_curados,nat::-8997699796108793986
-o asfalto cedeu perto da esquina e ta abrindo uma cratera,Buracos e danos nas vias,relatos_naturais_curados,nat::-6277960749751730263
-pavimento todo rachado e esburacado dificultando a passagem dos ônibus,Buracos e danos nas vias,relatos_naturais_curados,nat::-6847918090632127805
-jogaram muito entulho de construção e sofá velho na esquina da rua,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::-56920600937385312
-a varrição da rua não tá passando e as lixeiras públicas tão transbordando,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::-1415125752070217913
-rede de esgoto obstruída causando mau cheiro terrível na vizinhança,Saneamento e esgoto,relatos_naturais_curados,nat::-5720998598959195763
-bueiro entupido de lixo e folha quando chove alaga a rua inteira,Alagamentos e drenagem,relatos_naturais_curados,nat::-2881035249521785271
-alagamento constante na baixada da rua deixando os moradores ilhados,Alagamentos e drenagem,relatos_naturais_curados,nat::963216536646869076
-passeio estreito e todo irregular impedindo passagem de carrinho de bebê,Calçadas e acessibilidade,relatos_naturais_curados,nat::1719167920057363187
-galho grande quebrado pendurado na árvore da praça correndo risco de cair em alguém,Árvores e áreas públicas,relatos_naturais_curados,nat::2561304056897279104
-tampa do poco de visita do esgoto afundou e ta vazando tudo,Saneamento e esgoto,relatos_naturais_curados,nat::-5474358363125504832
-vazamento de esgoto a ceu aberto bem na esquina da escola,Saneamento e esgoto,relatos_naturais_curados,nat::-927721697630804605
-esgoto a ceu aberto atraindo ratos e baratas na rua,Saneamento e esgoto,relatos_naturais_curados,nat::-1300609067853230075
-passeio publico todo quebrado com vergalhao exposto,Calçadas e acessibilidade,relatos_naturais_curados,nat::4967364936692663304
-piso tatil arrancado e calcada toda irregular na avenida,Calçadas e acessibilidade,relatos_naturais_curados,nat::4523768245629147235
-pedestre obrigado a andar na pista pq a calcada ta toda quebrada,Calçadas e acessibilidade,relatos_naturais_curados,nat::7201932396277810541
-degraus da escadaria cedendo e colocando moradores em risco,Calçadas e acessibilidade,relatos_naturais_curados,nat::-3916163030325770449
-calcada estreita e esburacada na frente do hospital,Calçadas e acessibilidade,relatos_naturais_curados,nat::4139248954593318254
-reforma urgente na escadaria e corrimao da comunidade,Calçadas e acessibilidade,relatos_naturais_curados,nat::-850917113604990663
-boca de lobo cheia de lama e folha sem escoar agua da chuva,Alagamentos e drenagem,relatos_naturais_curados,nat::7858892584905450760
-acumulo de lixo organico atraindo urubu na esquina,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::-3239618225696273333
-poda urgente de arvore gigante na praca do bairro,Árvores e áreas públicas,relatos_naturais_curados,nat::-3239152921360123844
+Solicitação de projeto de pavimentacao e drenagem no bairro Sitio Dos Pintos   Sao Bras,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Gracas,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Cacote,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Ipsep,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Varzea,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Alto Santa Terezinha,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Fundao,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Brejo Da Guabiraba,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de projeto de pavimentacao e drenagem no bairro Madalena,Alagamentos e drenagem,dados_recife_156,156::solicitacao de projeto de pavimentacao e drenagem
+Solicitação de manutencao recuperacao de pontes e viadutos da cidade do recife no bairro Imbiribeira,Buracos e danos nas vias,dados_recife_156,156::solicitacao de manutencao recuperacao de pontes e viadutos da cidade do recife
+Solicitação de retirada de materiais - servicos no bairro Barro,Buracos e danos nas vias,dados_recife_156,156::solicitacao de retirada de materiais - servicos
+Solicitação de retirada de materiais - servicos no bairro Ibura,Buracos e danos nas vias,dados_recife_156,156::solicitacao de retirada de materiais - servicos
+Solicitação de retirada de materiais - servicos no bairro Varzea,Buracos e danos nas vias,dados_recife_156,156::solicitacao de retirada de materiais - servicos
+Solicitação de limpeza de escadarias no bairro Morro Da Conceicao,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Varzea,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Barro,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Arruda,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Brejo Da Guabiraba,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Nova Descoberta,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Alto Jose Bonifacio,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Alto Santa Terezinha,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Fundao,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Linha Do Tiro,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Alto Jose Do Pinho,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Beberibe,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Campo Grande,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Passarinho,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Dois Irmaos,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Sitio Dos Pintos   Sao Bras,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Ibura,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Macaxeira,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Cajueiro,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Coqueiral,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Casa Amarela,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Vasco Da Gama,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Corrego Do Jenipapo,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de limpeza de escadarias no bairro Cohab   Ibura De Cima,Calçadas e acessibilidade,dados_recife_156,156::solicitacao de limpeza de escadarias
+Solicitação de remocao de areia ou barro de enxurrada no bairro Sao Jose,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de remocao de areia ou barro de enxurrada
+Solicitação de remocao de areia ou barro de enxurrada no bairro Passarinho,Coleta de lixo e limpeza urbana,dados_recife_156,156::solicitacao de remocao de areia ou barro de enxurrada
+Solicitação de manutencao em lampada apagada no bairro Gracas,Iluminação pública,dados_recife_156,156::solicitacao de manutencao em lampada apagada
+Solicitação de manutencao em lampada apagada no bairro Ilha Do Retiro,Iluminação pública,dados_recife_156,156::solicitacao de manutencao em lampada apagada
+Solicitação de manutencao em lampada apagada no bairro Santana,Iluminação pública,dados_recife_156,156::solicitacao de manutencao em lampada apagada
+Solicitação de implantacao de vao de rede no bairro Santo Antonio,Iluminação pública,dados_recife_156,156::solicitacao de implantacao de vao de rede
+Solicitação de manutencao em lampada apagada no bairro Morro Da Conceicao,Iluminação pública,dados_recife_156,156::solicitacao de manutencao em lampada apagada
+Solicitação de manutencao em lampada apagada no bairro Boa Viagem,Iluminação pública,dados_recife_156,156::solicitacao de manutencao em lampada apagada
+Solicitação de manutencao em lampada apagada no bairro Brejo De Beberibe,Iluminação pública,dados_recife_156,156::solicitacao de manutencao em lampada apagada
+Solicitação de manutencao em lampada apagada no bairro Alto Do Mandu   Sitio Grande,Iluminação pública,dados_recife_156,156::solicitacao de manutencao em lampada apagada
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Afogados,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Cacote,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Dois Irmaos,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Barro,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Ibura,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Jordao,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Cohab   Ibura De Cima,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Gracas,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Agua Fria,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Sao Jose,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Areias,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Iputinga,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Boa Viagem,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de reposicao ou recuperacao de placas de sinalizacao de transito no bairro Sitio Dos Pintos   Sao Bras,Outros problemas urbanos,dados_recife_156,156::solicitacao de reposicao ou recuperacao de placas de sinalizacao de transito
+Solicitação de plantio de arvores ou arbusto no bairro Ilha Joana Bezerra,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Boa Vista,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Gracas,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Agua Fria,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Torre,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Varzea,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Alto Do Mandu   Sitio Grande,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Encruzilhada,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Aflitos,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação de plantio de arvores ou arbusto no bairro Imbiribeira,Árvores e áreas públicas,dados_recife_156,156::solicitacao de plantio de arvores ou arbusto
+Solicitação sobre drenagem (Emlurb),Alagamentos e drenagem,ouvidoria_recife_2021_2025,ouv::solicitacao sobre drenagem (emlurb)
+Informação sobre orientação sobre canal adequado (Emprel),Alagamentos e drenagem,ouvidoria_recife_2021_2025,ouv::informacao sobre orientacao sobre canal adequado (emprel)
+Sugestão sobre drenagem (Emlurb),Alagamentos e drenagem,ouvidoria_recife_2021_2025,ouv::sugestao sobre drenagem (emlurb)
+Informação sobre orientação sobre canal adequado (Geral do Município),Alagamentos e drenagem,ouvidoria_recife_2021_2025,ouv::informacao sobre orientacao sobre canal adequado (geral do municipio)
+Solicitação sobre orientação sobre canal adequado (Secretaria de Saúde),Alagamentos e drenagem,ouvidoria_recife_2021_2025,ouv::solicitacao sobre orientacao sobre canal adequado (secretaria de saude)
+Informação sobre orientação sobre canal adequado (Secretaria de Relações Institucionais),Alagamentos e drenagem,ouvidoria_recife_2021_2025,ouv::informacao sobre orientacao sobre canal adequado (secretaria de relacoes institucionais)
+"Sugestão sobre infraestrutura (Secretaria Planejamento, Gestão e Transformação Digital)",Buracos e danos nas vias,ouvidoria_recife_2021_2025,"ouv::sugestao sobre infraestrutura (secretaria planejamento, gestao e transformacao digital)"
+Informação sobre pavimentação (URB),Buracos e danos nas vias,ouvidoria_recife_2021_2025,ouv::informacao sobre pavimentacao (urb)
+Solicitação sobre recapeamento (URB),Buracos e danos nas vias,ouvidoria_recife_2021_2025,ouv::solicitacao sobre recapeamento (urb)
+Sugestão sobre pavimentação (Emlurb),Buracos e danos nas vias,ouvidoria_recife_2021_2025,ouv::sugestao sobre pavimentacao (emlurb)
+Sugestão sobre infraestrutura (Gabinete do Centro do Recife),Buracos e danos nas vias,ouvidoria_recife_2021_2025,ouv::sugestao sobre infraestrutura (gabinete do centro do recife)
+Sugestão sobre pavimentação (Site),Buracos e danos nas vias,ouvidoria_recife_2021_2025,ouv::sugestao sobre pavimentacao (site)
+"Solicitação sobre infraestrutura (Secretaria Planejamento, Gestão e Transformação Digital)",Buracos e danos nas vias,ouvidoria_recife_2021_2025,"ouv::solicitacao sobre infraestrutura (secretaria planejamento, gestao e transformacao digital)"
+Informação sobre feira de boa viagem (Secretaria de Política Urbana e Licenciamento),Buracos e danos nas vias,ouvidoria_recife_2021_2025,ouv::informacao sobre feira de boa viagem (secretaria de politica urbana e licenciamento)
+Informação sobre recapeamento (EMLURB),Buracos e danos nas vias,ouvidoria_recife_2021_2025,ouv::informacao sobre recapeamento (emlurb)
+Reclamação sobre manutenção e limpeza urbana (Secretaria de Saúde),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::reclamacao sobre manutencao e limpeza urbana (secretaria de saude)
+Informação sobre capinação (EMLURB),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::informacao sobre capinacao (emlurb)
+Informação sobre lixo hospitalar (Secretaria de Saúde),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::informacao sobre lixo hospitalar (secretaria de saude)
+Informação sobre descarte irregular de lixo (Emlurb),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::informacao sobre descarte irregular de lixo (emlurb)
+Denúncia sobre coleta seletiva (EMLURB),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::denuncia sobre coleta seletiva (emlurb)
+Solicitação sobre manutenção e limpeza urbana (URB),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::solicitacao sobre manutencao e limpeza urbana (urb)
+Pedido de Informação sobre manutenção e limpeza urbana (EMLURB),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::pedido de informacao sobre manutencao e limpeza urbana (emlurb)
+Sugestão sobre coleta seletiva (EMLURB),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::sugestao sobre coleta seletiva (emlurb)
+Reclamação sobre manutenção e limpeza urbana (CTTU),Coleta de lixo e limpeza urbana,ouvidoria_recife_2021_2025,ouv::reclamacao sobre manutencao e limpeza urbana (cttu)
+Solicitação sobre iluminação pública (Secretaria de Finanças),Iluminação pública,ouvidoria_recife_2021_2025,ouv::solicitacao sobre iluminacao publica (secretaria de financas)
+Reclamação sobre sinalização (CTTU),Outros problemas urbanos,ouvidoria_recife_2021_2025,ouv::reclamacao sobre sinalizacao (cttu)
+Informação sobre poluição sonora (Executiva de Controle e Fiscalização Ambiental),Outros problemas urbanos,ouvidoria_recife_2021_2025,ouv::informacao sobre poluicao sonora (executiva de controle e fiscalizacao ambiental)
+Informação sobre obras (Secretaria de Infraestrutura),Outros problemas urbanos,ouvidoria_recife_2021_2025,ouv::informacao sobre obras (secretaria de infraestrutura)
+Denúncia sobre saneamento (Site),Saneamento e esgoto,ouvidoria_recife_2021_2025,ouv::denuncia sobre saneamento (site)
+Reclamação sobre saneamento (Site),Saneamento e esgoto,ouvidoria_recife_2021_2025,ouv::reclamacao sobre saneamento (site)
+Denúncia sobre poda (EMLURB),Árvores e áreas públicas,ouvidoria_recife_2021_2025,ouv::denuncia sobre poda (emlurb)
+Reclamação sobre poda (Secretaria de Meio Ambiente e Sustentabilidade),Árvores e áreas públicas,ouvidoria_recife_2021_2025,ouv::reclamacao sobre poda (secretaria de meio ambiente e sustentabilidade)
+Reclamação sobre parque (Secretaria de Turismo e Lazer),Árvores e áreas públicas,ouvidoria_recife_2021_2025,ouv::reclamacao sobre parque (secretaria de turismo e lazer)
+calçamento de paralelepípedo todo afundado e solto na avenida,Buracos e danos nas vias,relatos_naturais_curados,nat::-750106704586294426
+pavimento todo rachado e esburacado dificultando a passagem dos ônibus,Buracos e danos nas vias,relatos_naturais_curados,nat::-535038072941934614
+buraco fundo bem na curva da rua muito perigoso pros motoqueiros,Buracos e danos nas vias,relatos_naturais_curados,nat::2390560504101782412
+trecho muito escuro e perigoso porque três postes estão apagados,Iluminação pública,relatos_naturais_curados,nat::-2179115035372572495
+o circuito de iluminação dessa quadra caiu e tá tudo breu,Iluminação pública,relatos_naturais_curados,nat::384013744236807111
+lâmpada do poste queimou depois da chuva de ontem,Iluminação pública,relatos_naturais_curados,nat::-1343336636398901431
+a varrição da rua não tá passando e as lixeiras públicas tão transbordando,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::-9053827084163895301
+coleta domiciliar atrasada há quatro dias no nosso bairro,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::-7611048485870130036
+toda vez que dá uma chuva forte a avenida fica intransitável de tão alagada,Alagamentos e drenagem,relatos_naturais_curados,nat::-5245000313865773750
+a praça do bairro tá abandonada com bancos quebrados e brinquedos enferrujados,Árvores e áreas públicas,relatos_naturais_curados,nat::106106124099639330
+precisa fazer poda urgente nas árvores que tão cobrindo a placa e a luz do poste,Árvores e áreas públicas,relatos_naturais_curados,nat::6919231145339893771
+caixa de esgoto estourada escorrendo agua contaminada na pista,Saneamento e esgoto,relatos_naturais_curados,nat::-3988570842902422143
+tampa de esgoto quebrada e vazando agua suja sem parar,Saneamento e esgoto,relatos_naturais_curados,nat::8403212998080234774
+esgoto voltando pela boca do bueiro com cheiro muito forte,Saneamento e esgoto,relatos_naturais_curados,nat::8799328446506793310
+pavimento todo cedendo com varias crateras na entrada do bairro,Buracos e danos nas vias,relatos_naturais_curados,nat::-1220329321792090538
+asfalto rachado e com buracos fundos perto da parada de onibus,Buracos e danos nas vias,relatos_naturais_curados,nat::-2977761974717367499
+alagamento constante na avenida por falta de limpeza nas galerias,Alagamentos e drenagem,relatos_naturais_curados,nat::-7569889150218131491
+agua empossada na rua inteira toda vez que da uma chuvinha,Alagamentos e drenagem,relatos_naturais_curados,nat::-4162335636047640990
+tres postes apagados seguidos na praca trazendo inseguranca,Iluminação pública,relatos_naturais_curados,nat::-6888095184792366367
+caminhao do lixo nao passou essa semana e acumulou tudo na esquina,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::6656517673089133966
+monte de entulho e metralha jogado na calcada da rua,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::-1889950815098129261
+lixao clandestino se formando no terreno baldio com muito mau cheiro,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::1846560238407721411
+acumulo de lixo organico atraindo urubu na esquina,Coleta de lixo e limpeza urbana,relatos_naturais_curados,nat::-4550238333681160237
+galhos de arvore encostando na rede eletrica na rua,Árvores e áreas públicas,relatos_naturais_curados,nat::6317190645180764189
+raiz de arvore levantando o muro e a fiacao da rua,Árvores e áreas públicas,relatos_naturais_curados,nat::-747845320383487375

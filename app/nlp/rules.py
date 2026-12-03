@@ -42,15 +42,12 @@ def calculate_priority(category: Optional[ComplaintCategory], text: str) -> Prio
 
 def get_next_missing_field_question(draft: ComplaintDraft) -> Optional[str]:
     if not draft.problem_location_text and not draft.location_confirmed:
-        return (
-            "Qual é o endereço aproximado (rua, avenida ou bairro) onde o problema está acontecendo? "
-            "Se preferir, você também pode confirmar o uso da localização atual do seu aparelho."
-        )
+        return "Onde isso está acontecendo? Me informe o nome da rua, avenida ou bairro."
 
     if not draft.reference_point:
-        return "Você poderia informar um ponto de referência próximo ao local (ex.: número, praça, escola ou comércio)?"
+        return "Tem algum ponto de referência por perto (como número, praça, escola ou comércio)?"
 
     if not draft.occurrence_time:
-        return "Há quanto tempo aproximadamente esse problema está ocorrendo?"
+        return "Há quanto tempo esse problema está por aí?"
 
     return None

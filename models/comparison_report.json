@@ -1,39 +1,39 @@
 {
   "selected_model": "SVM Linear Calibrado (TF-IDF + LinearSVC)",
   "calibration_strategy": "Platt sigmoid pos-oversampling ajustada na distribuicao real de validacao",
-  "validation_samples": 90,
+  "validation_samples": 110,
   "candidates": [
     {
       "model": "Regressão Logística (TF-IDF + Calibração Platt)",
-      "val_accuracy": 0.8556,
-      "val_precision_macro": 0.8686,
-      "val_recall_macro": 0.8429,
-      "val_f1_macro": 0.8503,
-      "latency_ms_per_msg": 0.0385
+      "val_accuracy": 0.9273,
+      "val_precision_macro": 0.8202,
+      "val_recall_macro": 0.8232,
+      "val_f1_macro": 0.8171,
+      "latency_ms_per_msg": 0.1423
     },
     {
       "model": "SVM Linear Calibrado (TF-IDF + LinearSVC)",
-      "val_accuracy": 0.8889,
-      "val_precision_macro": 0.8947,
-      "val_recall_macro": 0.8638,
-      "val_f1_macro": 0.8725,
-      "latency_ms_per_msg": 0.0425
+      "val_accuracy": 0.9545,
+      "val_precision_macro": 0.849,
+      "val_recall_macro": 0.8448,
+      "val_f1_macro": 0.8449,
+      "latency_ms_per_msg": 0.0944
     },
     {
       "model": "Multinomial Naive Bayes (TF-IDF + NB)",
-      "val_accuracy": 0.7889,
-      "val_precision_macro": 0.7886,
-      "val_recall_macro": 0.7671,
-      "val_f1_macro": 0.7631,
-      "latency_ms_per_msg": 0.0508
+      "val_accuracy": 0.8364,
+      "val_precision_macro": 0.7458,
+      "val_recall_macro": 0.7517,
+      "val_f1_macro": 0.739,
+      "latency_ms_per_msg": 0.079
     },
     {
       "model": "Random Forest (TF-IDF + 50 Árvores)",
-      "val_accuracy": 0.7111,
-      "val_precision_macro": 0.7327,
-      "val_recall_macro": 0.7066,
-      "val_f1_macro": 0.7132,
-      "latency_ms_per_msg": 0.0747
+      "val_accuracy": 0.6909,
+      "val_precision_macro": 0.6277,
+      "val_recall_macro": 0.6089,
+      "val_f1_macro": 0.6017,
+      "latency_ms_per_msg": 0.2502
     }
   ]
 }

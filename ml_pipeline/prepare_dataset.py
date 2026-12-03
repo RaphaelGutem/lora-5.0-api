@@ -1,3 +1,4 @@
+import glob
 import os
 import re
 import unicodedata
@@ -10,11 +11,11 @@ RANDOM_STATE = 42
 SERVICE_KEYWORDS = [
     ("Saneamento e esgoto", ["esgoto", "saneamento", "sanear", "fossa", "dejeto", "rede coletora"]),
     ("Alagamentos e drenagem", ["drenagem", "alagamento", "galeria", "canaleta", "canal", "boca de lobo", "bueiro", "desobstrucao", "riacho", "enchente"]),
-    ("Buracos e danos nas vias", ["tapa-buraco", "tapa buraco", "buraco", "recapeamento", "pavimentacao", "pavimento", "asfalto", "asfaltico", "terraplanagem", "via", "lombada", "paralelepipedo"]),
-    ("Cal\u00e7adas e acessibilidade", ["calcada", "acessibilidade", "rampa", "passeio", "escadaria", "corrimao", "pedestre"]),
-    ("Ilumina\u00e7\u00e3o p\u00fablica", ["iluminacao", "luminaria", "poste", "lampada", "luz", "circuito", "refletor"]),
+    ("Buracos e danos nas vias", ["tapa-buraco", "tapa buraco", "buraco", "recapeamento", "pavimentacao", "pavimento", "asfalto", "asfaltico", "terraplanagem", "via", "lombada", "paralelepipedo", "infraestrutura"]),
+    ("Calçadas e acessibilidade", ["calcada", "acessibilidade", "rampa", "passeio", "escadaria", "corrimao", "pedestre"]),
+    ("Iluminação pública", ["iluminacao", "luminaria", "poste", "lampada", "luz", "circuito", "refletor"]),
     ("Coleta de lixo e limpeza urbana", ["lixo", "coleta", "limpeza urbana", "varricao", "capinacao", "entulho", "descarte", "residuo", "metralha"]),
-    ("\u00c1rvores e \u00e1reas p\u00fablicas", ["arvore", "poda", "praca", "parque", "jardim", "jardinagem", "area verde", "vegetacao", "erradicacao"]),
+    ("Árvores e áreas públicas", ["arvore", "poda", "praca", "parque", "jardim", "jardinagem", "area verde", "vegetacao", "erradicacao"]),
     ("Outros problemas urbanos", ["semaforo", "transito", "sinalizacao", "barreira", "arrimo", "lona", "defesa civil", "cttu", "fiscalizacao", "poluicao", "obra", "abandonado"]),
 ]
 
@@ -30,7 +31,7 @@ def extract_service_group(text: str, origem: str) -> str:
     if origem == "dados_recife_156":
         prefix = re.split(r"\bno bairro\b", norm)[0].strip()
         return f"156::{prefix}"
-    if origem == "ouvidoria_recife_2024_2025":
+    if origem.startswith("ouvidoria_recife"):
         prefix = norm.split("-")[0].strip()
         return f"ouv::{prefix}"
     return f"nat::{hash(norm)}"
@@ -53,6 +54,18 @@ def sample_per_category(df: pd.DataFrame, max_per_cat: int) -> pd.DataFrame:
     return pd.concat(parts, ignore_index=True) if parts else df
 
 
+def read_csv_smart(path: str) -> pd.DataFrame:
+    for enc in ("utf-8", "latin1"):
+        for sep in (";", ","):
+            try:
+                df = pd.read_csv(path, sep=sep, encoding=enc, on_bad_lines="skip", low_memory=False)
+                if len(df.columns) > 1:
+                    return df
+            except Exception:
+                continue
+    return pd.DataFrame()
+
+
 def load_recife_156(path: str, max_per_category: int = 80) -> pd.DataFrame:
     if not os.path.exists(path):
         return pd.DataFrame(columns=["texto", "categoria", "origem"])
@@ -70,7 +83,7 @@ def load_recife_156(path: str, max_per_category: int = 80) -> pd.DataFrame:
         cat = map_to_official_category(f"{grupo} {service}")
         if not cat:
             continue
-        text = f"Solicita\u00e7\u00e3o de {service.lower()}" + (f" no bairro {bairro}" if bairro and bairro.lower() not in ("nan", "bairro") else "")
+        text = f"Solicitação de {service.lower()}" + (f" no bairro {bairro}" if bairro and bairro.lower() not in ("nan", "bairro") else "")
         records.append({"texto": text, "categoria": cat, "origem": "dados_recife_156"})
 
     if not records:
@@ -78,38 +91,54 @@ def load_recife_156(path: str, max_per_category: int = 80) -> pd.DataFrame:
 
     res = pd.DataFrame(records).drop_duplicates(subset=["texto"])
     res = sample_per_category(res, max_per_category)
-    print(f"[INFO] Registros extra\u00eddos da Central 156 Recife: {len(res)}")
+    print(f"[INFO] Registros extraídos da Central 156 Recife: {len(res)}")
     return res
 
 
-def load_ouvidoria_recife(paths: list[str], max_per_category: int = 35) -> pd.DataFrame:
+def load_ouvidoria_recife(paths: list[str], max_per_category: int = 45) -> pd.DataFrame:
     records = []
-    for path in paths:
+    for path in sorted(paths):
         if not os.path.exists(path):
             continue
-        df = pd.read_csv(path, sep=";", encoding="utf-8", on_bad_lines="skip")
+        df = read_csv_smart(path)
+        if df.empty:
+            continue
+
         assunto_col = next((c for c in df.columns if "assunto" in normalize_text(c)), None)
         detalhe_col = next((c for c in df.columns if "detalhe" in normalize_text(c) or "especificacao" in normalize_text(c)), None)
+        natureza_col = next((c for c in df.columns if "natureza" in normalize_text(c)), None)
+        orgao_col = next((c for c in df.columns if "orgao" in normalize_text(c)), None)
         if not assunto_col:
             continue
 
         for _, row in df.iterrows():
             assunto = str(row.get(assunto_col, "")).strip()
             detalhe = str(row.get(detalhe_col, "")).strip() if detalhe_col else ""
+            natureza = str(row.get(natureza_col, "")).strip() if natureza_col else ""
+            orgao = str(row.get(orgao_col, "")).strip() if orgao_col else ""
+
             if not assunto or assunto.lower() == "nan":
                 continue
-            combined = f"{assunto} - {detalhe}" if detalhe and detalhe.lower() != "nan" else assunto
-            cat = map_to_official_category(combined)
+
+            if detalhe and detalhe.lower() != "nan":
+                combined = f"{assunto} - {detalhe}"
+            elif natureza and natureza.lower() != "nan":
+                org_short = orgao.split("-")[-1].strip() if "-" in orgao else orgao
+                combined = f"{natureza} sobre {assunto.lower()}" + (f" ({org_short})" if org_short and org_short.lower() != "nan" else "")
+            else:
+                combined = assunto
+
+            cat = map_to_official_category(f"{assunto} {detalhe}")
             if not cat:
                 continue
-            records.append({"texto": combined, "categoria": cat, "origem": "ouvidoria_recife_2024_2025"})
+            records.append({"texto": combined, "categoria": cat, "origem": "ouvidoria_recife_2021_2025"})
 
     if not records:
         return pd.DataFrame(columns=["texto", "categoria", "origem"])
 
     df_all = pd.DataFrame(records).drop_duplicates(subset=["texto"])
     sampled = sample_per_category(df_all, max_per_category)
-    print(f"[INFO] Registros reais extra\u00eddos da Ouvidoria Recife (2024-2025): {len(sampled)}")
+    print(f"[INFO] Registros reais extraídos da Ouvidoria Recife (2021-2025): {len(sampled)}")
     return sampled
 
 
@@ -129,10 +158,8 @@ def main() -> None:
     os.makedirs("data/processed", exist_ok=True)
 
     df_156 = load_recife_156("data/raw/recife_156_2026.csv", max_per_category=80)
-    df_ouv = load_ouvidoria_recife([
-        "data/raw/ouvidoria_recife_2024.csv",
-        "data/raw/ouvidoria_recife_2025.csv",
-    ], max_per_category=35)
+    ouv_files = glob.glob("data/raw/*ouvidoria*.csv") + glob.glob("data/raw/*manifestacoes*.csv")
+    df_ouv = load_ouvidoria_recife(list(set(ouv_files)), max_per_category=45)
     df_nat = pd.read_csv("data/raw/relatos_cidadao.csv", encoding="utf-8")
     df_nat["origem"] = "relatos_naturais_curados"
     print(f"[INFO] Registros carregados de relatos_cidadao.csv: {len(df_nat)}")
@@ -146,16 +173,16 @@ def main() -> None:
     before_dedup = len(df)
     df["_norm"] = df["texto"].apply(normalize_text)
     df = df.drop_duplicates(subset=["_norm"]).drop(columns=["_norm"]).reset_index(drop=True)
-    print(f"[INFO] Deduplica\u00e7\u00e3o normalizada: {before_dedup} -> {len(df)} registros \u00fanicos")
+    print(f"[INFO] Deduplicação normalizada: {before_dedup} -> {len(df)} registros únicos")
 
     df["service_group"] = [extract_service_group(t, o) for t, o in zip(df["texto"], df["origem"])]
 
-    print("\n=== DISTRIBUI\u00c7\u00c3O \u00daNICA POR CATEGORIA (ANTES DO OVERSAMPLING) ===")
+    print("\n=== DISTRIBUIÇÃO ÚNICA POR CATEGORIA (ANTES DO OVERSAMPLING) ===")
     print(df["categoria"].value_counts())
 
-    print("\n=== DISTRIBUI\u00c7\u00c3O POR ORIGEM ===")
+    print("\n=== DISTRIBUIÇÃO POR ORIGEM ===")
     print(df["origem"].value_counts())
-    print(f"\nTotal \u00fanico consolidado: {len(df)} registros | Grupos estruturais \u00fanicos: {df['service_group'].nunique()}")
+    print(f"\nTotal único consolidado: {len(df)} registros | Grupos estruturais únicos: {df['service_group'].nunique()}")
 
     n_classes = df["categoria"].nunique()
     sgkf_outer = StratifiedGroupKFold(n_splits=4, shuffle=True, random_state=RANDOM_STATE)
@@ -179,10 +206,10 @@ def main() -> None:
     val_df.to_csv("data/processed/val.csv", index=False, encoding="utf-8")
     test_df.to_csv("data/processed/test.csv", index=False, encoding="utf-8")
 
-    print("\n[SUCESSO] Parti\u00e7\u00f5es agrupadas por servi\u00e7o (Zero vazamento de template):")
-    print(f"- Treino bruto: {len(train_raw)} -> Ap\u00f3s Oversampling com reposi\u00e7\u00e3o: {len(train_balanced)} ({train_balanced['categoria'].value_counts().iloc[0]} por classe)")
-    print(f"- Valida\u00e7\u00e3o in\u00e9dita (servi\u00e7os in\u00e9ditos): {len(val_df)}")
-    print(f"- Teste isolado in\u00e9dito (servi\u00e7os in\u00e9ditos): {len(test_df)}")
+    print("\n[SUCESSO] Partições agrupadas por serviço (Zero vazamento de template):")
+    print(f"- Treino bruto: {len(train_raw)} -> Após Oversampling com reposição: {len(train_balanced)} ({train_balanced['categoria'].value_counts().iloc[0]} por classe)")
+    print(f"- Validação inédita (serviços inéditos): {len(val_df)}")
+    print(f"- Teste isolado inédito (serviços inéditos): {len(test_df)}")
 
 
 if __name__ == "__main__":
